@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>선택 의문문 30제 - English Easy~</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.6;
+            letter-spacing: -0.018em;
+        }
+
+        /* 상단 네비게이션 */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 14px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            font-size: 0.88rem;
+            padding: 7px 12px;
+            border-radius: 8px;
+            background-color: #f1f5f9;
+            transition: background-color 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .brand-logo {
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: #2563eb;
+            letter-spacing: -0.025em;
+            white-space: nowrap;
+        }
+
+        /* 메인 컨테이너 */
+        main {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 28px 20px 80px;
+        }
+
+        /* 히어로 & 프로필 */
+        .hero-section {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
+            margin-bottom: 24px;
+        }
+
+        .catchphrase {
+            font-size: 1.45rem;
+            font-weight: 800;
+            line-height: 1.38;
+            letter-spacing: -0.025em;
+            margin-bottom: 22px;
+            word-break: keep-all;
+        }
+
+        .catchphrase span {
+            color: #fde047;
+        }
+
+        .profile-box {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.14);
+            padding: 14px 26px;
+            border-radius: 16px;
+            backdrop-filter: blur(4px);
+        }
+
+        .profile-img {
+            width: 82px;
+            height: 82px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+            background-color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+
+        .instructor-name {
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        /* 카드 공통 */
+        .panel-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+            margin-bottom: 20px;
+        }
+
+        .top-meta-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .category-pill {
+            background-color: #eff6ff;
+            color: #2563eb;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+        }
+
+        .progress-text {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        /* 문제 상단 컨트롤 메뉴 */
+        .q-top-controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+        }
+
+        .btn {
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            padding: 10px 16px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .btn-play {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .btn-play:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-play.playing {
+            background-color: #dc2626;
+        }
+
+        .btn-script {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+
+        .btn-script:hover {
+            background-color: #cbd5e1;
+        }
+
+        .btn-secondary {
+            background-color: #eff6ff;
+            color: #2563eb;
+            border: 1px solid #bfdbfe;
+        }
+
+        .btn-secondary:hover {
+            background-color: #dbeafe;
+        }
+
+        .btn-dark {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+
+        .btn-dark:hover {
+            background-color: #1e293b;
+        }
+
+        /* 질문 박스 */
+        .question-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+        }
+
+        .question-line {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .q-prefix {
+            color: #2563eb;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        /* 블러 처리 상태 */
+        .blurred-text {
+            filter: blur(7px);
+            opacity: 0.45;
+            user-select: none;
+            transition: filter 0.25s ease, opacity 0.25s ease;
+        }
+
+        .revealed-text {
+            filter: none;
+            opacity: 1;
+            user-select: text;
+        }
+
+        /* 스피커 개별 재생 버튼 */
+        .speaker-btn {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            width: 38px;
+            height: 38px;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: background-color 0.18s ease, border-color 0.18s ease;
+        }
+
+        .speaker-btn:hover {
+            background-color: #e2e8f0;
+            border-color: #94a3b8;
+        }
+
+        /* 보기 리스트 */
+        .choices-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .choice-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .choice-btn {
+            flex: 1;
+            text-align: left;
+            background-color: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #1e293b;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .choice-btn:hover:not(:disabled) {
+            border-color: #2563eb;
+            background-color: #f8fafc;
+        }
+
+        .choice-btn.correct {
+            border-color: #16a34a;
+            background-color: #f0fdf4;
+            color: #14532d;
+        }
+
+        .choice-btn.wrong {
+            border-color: #dc2626;
+            background-color: #fef2f2;
+            color: #7f1d1d;
+        }
+
+        /* 피드백 박스 */
+        .feedback-box {
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-top: 12px;
+            display: none;
+        }
+
+        .feedback-box.show {
+            display: block;
+        }
+
+        .feedback-box.correct {
+            background-color: #f0fdf4;
+            border: 1px solid #86efac;
+        }
+
+        .feedback-box.wrong {
+            background-color: #fef2f2;
+            border: 1px solid #fca5a5;
+        }
+
+        .feedback-headline {
+            font-size: 1.1rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .feedback-box.correct .feedback-headline {
+            color: #15803d;
+        }
+
+        .feedback-box.wrong .feedback-headline {
+            color: #b91c1c;
+        }
+
+        .explanation-detail {
+            font-size: 0.96rem;
+            color: #1e293b;
+            line-height: 1.65;
+        }
+
+        .explanation-detail p {
+            margin-bottom: 8px;
+        }
+
+        .explanation-detail p:last-child {
+            margin-bottom: 0;
+        }
+
+        .next-btn-wrap {
+            margin-top: 16px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        /* 결과 화면 */
+        #result-view {
+            display: none;
+        }
+
+        .result-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .result-subtitle {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 24px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .stat-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #64748b;
+            margin-bottom: 6px;
+        }
+
+        .stat-value {
+            font-size: 1.45rem;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .graph-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 24px;
+        }
+
+        .graph-heading {
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            color: #1e293b;
+        }
+
+        .stacked-bar {
+            width: 100%;
+            height: 36px;
+            background-color: #e2e8f0;
+            border-radius: 999px;
+            overflow: hidden;
+            display: flex;
+            margin-bottom: 14px;
+        }
+
+        .bar-first {
+            background-color: #2563eb;
+            height: 100%;
+            transition: width 0.5s ease;
+        }
+
+        .bar-second {
+            background-color: #10b981;
+            height: 100%;
+            transition: width 0.5s ease;
+        }
+
+        .bar-wrong {
+            background-color: #ef4444;
+            height: 100%;
+            transition: width 0.5s ease;
+        }
+
+        .legend-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #334155;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .legend-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .result-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        /* 듣고 따라 읽기 훈련 모드 */
+        #shadowing-view {
+            display: none;
+        }
+
+        .shadowing-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .shadowing-item {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin-bottom: 14px;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+        }
+
+        .shadowing-item.speaking-active {
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        .shadowing-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 8px;
+        }
+
+        .shadowing-num {
+            font-weight: 800;
+            color: #2563eb;
+            font-size: 0.95rem;
+        }
+
+        .shadowing-item-btns {
+            display: flex;
+            gap: 8px;
+        }
+
+        .btn-sm {
+            padding: 6px 12px;
+            font-size: 0.82rem;
+            border-radius: 8px;
+        }
+
+        .shadowing-lines {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .shadowing-lines p {
+            margin-bottom: 6px;
+        }
+
+        .shadowing-lines p:last-child {
+            margin-bottom: 0;
+            color: #15803d;
+        }
+
+        .hidden-sentence {
+            visibility: hidden;
+        }
+
+        .status-toast {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #2563eb;
+            margin-bottom: 14px;
+            min-height: 22px;
+        }
+
+        @media (max-width: 600px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            .catchphrase {
+                font-size: 1.25rem;
+            }
+            .question-line {
+                font-size: 1.06rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="nav-left">
+                <a href="../index" class="nav-link">메인으로</a>
+                <a href="../toeic_part2.html" class="nav-link">테스트 목록으로</a>
+            </div>
+            <div class="brand-logo">English Easy~</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1 class="catchphrase">
+                질문에 자연스러운<br>
+                <span>response</span>를 찾아라!
+            </h1>
+            <div class="profile-box">
+                <img src="remove_background_2.png" alt="영어 Master 주대명 프로필 사진" class="profile-img" onerror="this.src='https://via.placeholder.com/150/e2e8f0/475569?text=Photo'">
+                <div class="instructor-name">영어 Master 주대명</div>
+            </div>
+        </section>
+
+        <!-- 1. 문제 풀이 화면 -->
+        <section id="quiz-view" class="panel-card">
+            <div class="top-meta-bar">
+                <span class="category-pill">선택 의문문 · 30문항</span>
+                <span class="progress-text" id="progress-indicator">문제 1 / 30</span>
+            </div>
+
+            <div class="q-top-controls">
+                <button type="button" class="btn btn-play" id="play-all-btn">▶ 문제 재생</button>
+                <button type="button" class="btn btn-script" id="toggle-script-btn">스크립트 가리기</button>
+            </div>
+
+            <div class="question-box">
+                <div class="question-line">
+                    <button type="button" class="speaker-btn" id="speak-question-btn" aria-label="문제 개별 듣기" title="문제 개별 듣기">🔊</button>
+                    <span class="q-prefix">Q.</span>
+                    <span id="question-text" class="blurred-text"></span>
+                </div>
+            </div>
+
+            <div class="choices-list" id="choices-container"></div>
+
+            <div class="feedback-box" id="feedback-box">
+                <div class="feedback-headline" id="feedback-headline"></div>
+                <div class="explanation-detail" id="explanation-detail"></div>
+                <div class="next-btn-wrap">
+                    <button type="button" class="btn btn-dark" id="next-question-btn">다음 문제 →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 결과 및 그래프 화면 -->
+        <section id="result-view" class="panel-card">
+            <h2 class="result-title">테스트 결과 분석</h2>
+            <p class="result-subtitle" id="result-summary-text"></p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-label">총 정답률</div>
+                    <div class="stat-value" id="stat-correct-rate">0%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">오답률</div>
+                    <div class="stat-value" id="stat-wrong-rate">0%</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">1차 / 2차 정답</div>
+                    <div class="stat-value" id="stat-attempt-split">0 / 0</div>
+                </div>
+            </div>
+
+            <div class="graph-box">
+                <div class="graph-heading">전체 문항 대비 정답률 · 오답률 그래프</div>
+                <div class="stacked-bar">
+                    <div class="bar-first" id="bar-first" style="width: 0%;"></div>
+                    <div class="bar-second" id="bar-second" style="width: 0%;"></div>
+                    <div class="bar-wrong" id="bar-wrong" style="width: 0%;"></div>
+                </div>
+                <div class="legend-list">
+                    <div class="legend-item">
+                        <span class="legend-dot" style="background-color: #2563eb;"></span>
+                        <span id="legend-first">1차 시도 정답: 0문항 (0%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-dot" style="background-color: #10b981;"></span>
+                        <span id="legend-second">2차 시도 정답: 0문항 (0%)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-dot" style="background-color: #ef4444;"></span>
+                        <span id="legend-wrong">오답: 0문항 (0%)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <button type="button" class="btn btn-secondary" id="retry-wrong-btn">틀린 문제 다시 풀기</button>
+                <button type="button" class="btn btn-script" id="retry-all-btn">전체 문제 다시 풀기</button>
+                <button type="button" class="btn btn-play" id="start-shadowing-btn">듣고 따라 읽기</button>
+            </div>
+        </section>
+
+        <!-- 3. 듣고 따라 읽기 훈련 모드 -->
+        <section id="shadowing-view" class="panel-card">
+            <div class="shadowing-top">
+                <div>
+                    <h2 class="result-title" style="margin-bottom: 4px;">듣고 따라 읽기 훈련</h2>
+                    <p class="result-subtitle" style="margin-bottom: 0;">문제와 정답을 듣고 문장 뒤 휴지 시간 동안 소리 내어 따라 읽어보세요.</p>
+                </div>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                    <button type="button" class="btn btn-script" id="back-to-result-btn">← 결과로 돌아가기</button>
+                    <button type="button" class="btn btn-play" id="shadowing-play-all-btn">▶ 따라 읽기</button>
+                </div>
+            </div>
+
+            <div class="status-toast" id="shadowing-status"></div>
+            <div id="shadowing-list"></div>
+        </section>
+    </main>
+
+    <script>
+        // 토익 Part 2 선택 의문문 (A or B) 30문항
+        const QUESTIONS = [
+            {
+                id: 1,
+                question: "Would you like coffee or green tea with your breakfast?",
+                questionKo: "아침 식사에 커피를 드실래요, 녹차를 드실래요?",
+                choices: { A: "Green tea, please.", B: "At eight o’clock.", C: "In the hotel dining room." },
+                choicesKo: { A: "녹차로 주세요.", B: "8시에요.", C: "호텔 식당에서요." },
+                answer: "A",
+                explanation: "선택 의문문에는 Yes/No 대신 제시된 선택지 중 하나(Green tea, please.)를 골라 답하는 (A)가 자연스럽습니다."
+            },
+            {
+                id: 2,
+                question: "Should we hold the workshop on Tuesday or Thursday?",
+                questionKo: "워크숍을 화요일에 열까요, 목요일에 열까요?",
+                choices: { A: "Twenty participants.", B: "Thursday works better for the speakers.", C: "In Room 201." },
+                choicesKo: { A: "참가자 스무 명이요.", B: "연사들에게는 목요일이 더 좋아요.", C: "201호에서요." },
+                answer: "B",
+                explanation: "두 날짜 중 하나를 선택하고 이유를 덧붙인 (B)가 정답입니다."
+            },
+            {
+                id: 3,
+                question: "Are you taking the subway or a taxi to the station?",
+                questionKo: "역까지 지하철로 가시나요, 택시로 가시나요?",
+                choices: { A: "A round-trip ticket.", B: "A taxi—I have two heavy suitcases.", C: "About fifteen minutes." },
+                choicesKo: { A: "왕복표예요.", B: "택시로 갈게요. 무거운 가방이 두 개 있거든요.", C: "약 15분 정도요." },
+                answer: "B",
+                explanation: "선택지 중 택시(A taxi)를 고르고 이유를 설명하는 (B)가 적절합니다."
+            },
+            {
+                id: 4,
+                question: "Do you prefer the morning flight or the afternoon flight?",
+                questionKo: "오전 항공편과 오후 항공편 중 어느 쪽을 선호하시나요?",
+                choices: { A: "The morning one so I can arrive before noon.", B: "Terminal two.", C: "A window seat." },
+                choicesKo: { A: "정오 전에 도착할 수 있게 오전 편이요.", B: "제2터미널이요.", C: "창가 좌석이요." },
+                answer: "A",
+                explanation: "선호하는 항공편(The morning one)을 명확히 선택하는 (A)가 자연스럽습니다."
+            },
+            {
+                id: 5,
+                question: "Did Mr. Park send the file by email or upload it to the cloud?",
+                questionKo: "박 씨는 파일을 이메일로 보냈나요, 클라우드에 올렸나요?",
+                choices: { A: "The sales projection.", B: "He uploaded it to the shared folder.", C: "Earlier this morning." },
+                choicesKo: { A: "매출 전망 자료예요.", B: "공유 폴더에 올렸어요.", C: "오늘 아침 일찍이요." },
+                answer: "B",
+                explanation: "제시된 두 가지 방식 중 클라우드 업로드(uploaded it...)를 답하는 (B)가 정답입니다."
+            },
+            {
+                id: 6,
+                question: "Should we print the handouts in color or black and white?",
+                questionKo: "유인물을 컬러로 인쇄할까요, 흑백으로 인쇄할까요?",
+                choices: { A: "Black and white is fine for the draft.", B: "Thirty copies.", C: "On the conference table." },
+                choicesKo: { A: "초안용이니 흑백이면 충분해요.", B: "30부예요.", C: "회의 테이블 위에요." },
+                answer: "A",
+                explanation: "선택지 중 흑백(Black and white)을 고르고 용도를 덧붙이는 (A)가 맞습니다."
+            },
+            {
+                id: 7,
+                question: "Will the client visit our office or meet us online?",
+                questionKo: "고객이 우리 사무실로 방문하나요, 온라인으로 만나나요?",
+                choices: { A: "At two-thirty.", B: "They’re coming to the office on Friday.", C: "A new contract." },
+                choicesKo: { A: "2시 30분에요.", B: "금요일에 사무실로 오실 거예요.", C: "새 계약서예요." },
+                answer: "B",
+                explanation: "방문과 온라인 중 사무실 방문(coming to the office)을 답하는 (B)가 정답입니다."
+            },
+            {
+                id: 8,
+                question: "Do you want to eat at the cafeteria or grab a sandwich nearby?",
+                questionKo: "구내식당에서 먹을래요, 근처에서 샌드위치 살래요?",
+                choices: { A: "Either one sounds good to me.", B: "An iced coffee.", C: "Around noon." },
+                choicesKo: { A: "어느 쪽이든 저는 다 좋아요.", B: "아이스 커피요.", C: "정오쯤에요." },
+                answer: "A",
+                explanation: "선택 의문문에는 둘 다 괜찮다는 뜻의 Either one sounds good으로 답할 수 있습니다. (A)가 자연스럽습니다."
+            },
+            {
+                id: 9,
+                question: "Is the new monitor on the left desk or the right desk?",
+                questionKo: "새 모니터가 왼쪽 책상에 있나요, 오른쪽 책상에 있나요?",
+                choices: { A: "Twenty-seven inches.", B: "It’s on the right desk near the window.", C: "Delivered yesterday." },
+                choicesKo: { A: "27인치예요.", B: "창가 쪽 오른쪽 책상에 있어요.", C: "어제 배송됐어요." },
+                answer: "B",
+                explanation: "위치를 묻는 선택 의문문에 오른쪽 책상(the right desk)을 알려 주는 (B)가 정답입니다."
+            },
+            {
+                id: 10,
+                question: "Would you like to pay by credit card or cash?",
+                questionKo: "신용카드로 결제하시겠어요, 현금으로 결제하시겠어요?",
+                choices: { A: "Credit card, please.", B: "A receipt.", C: "Forty-five dollars." },
+                choicesKo: { A: "신용카드로 할게요.", B: "영수증이요.", C: "45달러예요." },
+                answer: "A",
+                explanation: "결제 수단 선택 의문문에 신용카드(Credit card, please.)로 답하는 (A)가 적절합니다."
+            },
+            {
+                id: 11,
+                question: "Should we start the presentation now or wait five minutes?",
+                questionKo: "지금 발표를 시작할까요, 5분 기다릴까요?",
+                choices: { A: "In the main hall.", B: "Let’s wait five minutes for the late arrivals.", C: "Twenty slides." },
+                choicesKo: { A: "메인 홀에서요.", B: "늦게 오는 분들을 위해 5분만 기다리죠.", C: "슬라이드 스무 장이요." },
+                answer: "B",
+                explanation: "두 선택지 중 5분 대기(wait five minutes)를 고르고 이유를 말하는 (B)가 정답입니다."
+            },
+            {
+                id: 12,
+                question: "Are you going to the seminar on Monday or Wednesday?",
+                questionKo: "월요일 세미나에 가시나요, 수요일 세미나에 가시나요?",
+                choices: { A: "On the fourth floor.", B: "I’m attending the Wednesday session.", C: "A marketing team." },
+                choicesKo: { A: "4층에서요.", B: "수요일 세션에 참석할 거예요.", C: "마케팅 팀이요." },
+                answer: "B",
+                explanation: "참석할 요일(the Wednesday session)을 명확히 선택하는 (B)가 자연스럽습니다."
+            },
+            {
+                id: 13,
+                question: "Did the delivery arrive at the front gate or the loading dock?",
+                questionKo: "배송이 정문으로 왔나요, 하역장으로 왔나요?",
+                choices: { A: "At the loading dock around ten.", B: "Ten boxes.", C: "By freight truck." },
+                choicesKo: { A: "10시쯤 하역장으로 왔어요.", B: "열 상자예요.", C: "화물트럭으로요." },
+                answer: "A",
+                explanation: "배송 장소 중 하역장(the loading dock)을 답하는 (A)가 맞습니다."
+            },
+            {
+                id: 14,
+                question: "Would you rather have a window seat or an aisle seat?",
+                questionKo: "창가 좌석과 통로 좌석 중 어느 쪽을 원하시나요?",
+                choices: { A: "Row fourteen.", B: "An aisle seat is easier for getting up.", C: "At seven o’clock." },
+                choicesKo: { A: "14열이요.", B: "일어나기엔 통로 좌석이 더 편해요.", C: "7시에요." },
+                answer: "B",
+                explanation: "Would you rather A or B? 질문에 통로 좌석(An aisle seat) 선택과 이유를 답하는 (B)가 적절합니다."
+            },
+            {
+                id: 15,
+                question: "Should I save the report as a PDF or a Word document?",
+                questionKo: "보고서를 PDF로 저장할까요, 워드 문서로 저장할까요?",
+                choices: { A: "Save it as a PDF before sending it out.", B: "Ten pages long.", C: "In the shared drive." },
+                choicesKo: { A: "보내기 전에 PDF로 저장해 주세요.", B: "분량 10쪽이에요.", C: "공유 드라이브에 있어요." },
+                answer: "A",
+                explanation: "파일 형식 선택 의문문에 PDF 저장(Save it as a PDF)을 안내하는 (A)가 정답입니다."
+            },
+            {
+                id: 16,
+                question: "Is the training session in the main office or at the branch?",
+                questionKo: "교육 세션이 본사에서 열리나요, 지사에서 열리나요?",
+                choices: { A: "At nine-thirty.", B: "It’s at the downtown branch.", C: "Fifteen employees." },
+                choicesKo: { A: "9시 30분에요.", B: "시내 지사에서 열려요.", C: "직원 열다섯 명이요." },
+                answer: "B",
+                explanation: "장소 선택 의문문에 지사(the downtown branch)를 답하는 (B)가 자연스럽습니다."
+            },
+            {
+                id: 17,
+                question: "Do you need the large envelopes or the small ones?",
+                questionKo: "큰 봉투가 필요한가요, 작은 봉투가 필요한가요?",
+                choices: { A: "The large ones for the catalog.", B: "Twenty envelopes.", C: "On the top shelf." },
+                choicesKo: { A: "카탈로그용으로 큰 봉투가 필요해요.", B: "봉투 스무 장이요.", C: "맨 위 선반에 있어요." },
+                answer: "A",
+                explanation: "필요한 봉투 크기(The large ones)를 선택하고 용도를 밝히는 (A)가 맞습니다."
+            },
+            {
+                id: 18,
+                question: "Will Ms. Kim lead the briefing or will Mr. Cho?",
+                questionKo: "김 씨가 브리핑을 진행하나요, 조 씨가 진행하나요?",
+                choices: { A: "In Conference Room A.", B: "Mr. Cho is covering it since Ms. Kim is away.", C: "At eleven o’clock." },
+                choicesKo: { A: "회의실 A에서요.", B: "김 씨가 부재중이라 조 씨가 대신 진행해요.", C: "11시에요." },
+                answer: "B",
+                explanation: "진행자 선택 의문문에 조 씨(Mr. Cho)를 고르고 이유를 설명하는 (B)가 정답입니다."
+            },
+            {
+                id: 19,
+                question: "Should we order pizza or sushi for the team lunch?",
+                questionKo: "팀 점심으로 피자를 주문할까요, 초밥을 주문할까요?",
+                choices: { A: "Let’s order pizza—it’s easy to share.", B: "For eight people.", C: "Around noon." },
+                choicesKo: { A: "피자로 주문하죠. 나눠 먹기 편하잖아요.", B: "여덟 명분이에요.", C: "정오쯤에요." },
+                answer: "A",
+                explanation: "메뉴 선택 의문문에 피자(pizza) 선택과 이유를 말하는 (A)가 자연스럽습니다."
+            },
+            {
+                id: 20,
+                question: "Did you book the hotel for two nights or three nights?",
+                questionKo: "호텔을 2박으로 예약하셨나요, 3박으로 예약하셨나요?",
+                choices: { A: "Near the airport.", B: "Two nights—we fly back on Wednesday.", C: "A single room." },
+                choicesKo: { A: "공항 근처예요.", B: "2박이요. 수요일에 돌아오는 비행기예요.", C: "싱글룸이에요." },
+                answer: "B",
+                explanation: "숙박 일수 선택 의문문에 2박(Two nights)으로 답하고 귀국 일정을 덧붙이는 (B)가 적절합니다."
+            },
+            {
+                id: 21,
+                question: "Do you want to review the contract now or after lunch?",
+                questionKo: "계약서를 지금 검토할래요, 점심 후에 검토할래요?",
+                choices: { A: "After lunch—I’m finishing another task first.", B: "Three pages.", C: "In the folder." },
+                choicesKo: { A: "점심 후에 해요. 다른 업무를 먼저 끝내고 있거든요.", B: "세 쪽이에요.", C: "폴더 안에 있어요." },
+                answer: "A",
+                explanation: "검토 시점 선택 의문문에 점심 후(After lunch)를 고르고 이유를 말하는 (A)가 정답입니다."
+            },
+            {
+                id: 22,
+                question: "Is the conference call at three or four this afternoon?",
+                questionKo: "오늘 오후 전화 회의가 3시인가요, 4시인가요?",
+                choices: { A: "With the overseas team.", B: "It was moved to four o’clock.", C: "Thirty minutes." },
+                choicesKo: { A: "해외 팀과요.", B: "4시로 변경되었어요.", C: "30분이요." },
+                answer: "B",
+                explanation: "회의 시각 선택 의문문에 4시(four o’clock)로 답하는 (B)가 자연스럽습니다."
+            },
+            {
+                id: 23,
+                question: "Should we take the express bus or the local train?",
+                questionKo: "급행버스를 탈까요, 일반 열차를 탈까요?",
+                choices: { A: "The express bus is faster during rush hour.", B: "Platform three.", C: "Five dollars." },
+                choicesKo: { A: "출퇴근 시간에는 급행버스가 더 빨라요.", B: "3번 승강장이요.", C: "5달러예요." },
+                answer: "A",
+                explanation: "교통수단 선택 의문문에 급행버스(The express bus)를 선택하고 이유를 제시하는 (A)가 맞습니다."
+            },
+            {
+                id: 24,
+                question: "Do you prefer hot coffee or iced coffee?",
+                questionKo: "따뜻한 커피와 아이스 커피 중 어느 쪽을 좋아하시나요?",
+                choices: { A: "At the corner café.", B: "Iced coffee, even in cooler weather.", C: "A medium cup." },
+                choicesKo: { A: "모퉁이 카페에서요.", B: "날씨가 좀 쌀쌀해도 아이스 커피가 좋아요.", C: "미디엄 컵이요." },
+                answer: "B",
+                explanation: "선호 음료 선택 의문문에 아이스 커피(Iced coffee)를 고르는 (B)가 정답입니다."
+            },
+            {
+                id: 25,
+                question: "Will you announce the winner at the ceremony or by email?",
+                questionKo: "시상식에서 우승자를 발표하나요, 이메일로 발표하나요?",
+                choices: { A: "At the ceremony at the end of the event.", B: "Three finalists.", C: "In the auditorium." },
+                choicesKo: { A: "행사 막바지 시상식에서 발표해요.", B: "최종 후보 세 명이요.", C: "대강당에서요." },
+                answer: "A",
+                explanation: "발표 방식 선택 의문문에 시상식(At the ceremony)으로 답하는 (A)가 자연스럽습니다."
+            },
+            {
+                id: 26,
+                question: "Are we using the blue binder or the green binder for the archive?",
+                questionKo: "보관용으로 파란색 바인더를 쓰나요, 초록색 바인더를 쓰나요?",
+                choices: { A: "On the top shelf.", B: "Use the green one for this year’s records.", C: "Fifty documents." },
+                choicesKo: { A: "맨 위 선반에 있어요.", B: "올해 기록에는 초록색 바인더를 쓰세요.", C: "문서 50건이에요." },
+                answer: "B",
+                explanation: "바인더 선택 의문문에 초록색(the green one)을 지정해 주는 (B)가 적절합니다."
+            },
+            {
+                id: 27,
+                question: "Would you like to join the morning walk or the afternoon tour?",
+                questionKo: "오전 산책에 참여하시겠어요, 오후 투어에 참여하시겠어요?",
+                choices: { A: "I’ll sign up for the afternoon tour.", B: "Near the lobby.", C: "Two hours." },
+                choicesKo: { A: "오후 투어로 신청할게요.", B: "로비 근처에 있어요.", C: "두 시간이요." },
+                answer: "A",
+                explanation: "일정 선택 의문문에 오후 투어(the afternoon tour)를 고르는 (A)가 정답입니다."
+            },
+            {
+                id: 28,
+                question: "Did the technician repair the scanner or replace the whole unit?",
+                questionKo: "기술자가 스캐너를 수리했나요, 기기 전체를 교체했나요?",
+                choices: { A: "In the copy room.", B: "They replaced the feeder roller and fixed it.", C: "This morning." },
+                choicesKo: { A: "복사실에 있어요.", B: "급지 롤러를 교체해서 고쳤어요.", C: "오늘 아침에요." },
+                answer: "B",
+                explanation: "조치 내역 선택 의문문에 부품 교체 수리 내용을 답하는 (B)가 자연스럽습니다."
+            },
+            {
+                id: 29,
+                question: "Should we host the reception indoors or on the terrace?",
+                questionKo: "리셉션을 실내에서 열까요, 테라스에서 열까요?",
+                choices: { A: "Let’s check the weather forecast before deciding.", B: "Forty guests.", C: "At six o’clock." },
+                choicesKo: { A: "결정하기 전에 일기 예보를 확인해 보죠.", B: "손님 마흔 명이요.", C: "6시에요." },
+                answer: "A",
+                explanation: "선택 의문문에 조건부 판단(일기 예보 확인 후 결정)을 답하는 현실적인 응답 (A)가 맞습니다."
+            },
+            {
+                id: 30,
+                question: "Do you want the summary chart on page one or page two?",
+                questionKo: "요약 차트를 1쪽에 넣을까요, 2쪽에 넣을까요?",
+                choices: { A: "Ten data points.", B: "Put it on page one so readers see it right away.", C: "In the report." },
+                choicesKo: { A: "데이터 열 개예요.", B: "독자들이 바로 볼 수 있게 1쪽에 넣어 주세요.", C: "보고서 안에 있어요." },
+                answer: "B",
+                explanation: "배치 위치 선택 의문문에 1쪽(page one) 선택과 이유를 말하는 (B)가 정답입니다."
+            }
+        ];
+
+        let activeQuestionPool = [...QUESTIONS];
+        let currentIndex = 0;
+        let scriptRevealed = false;
+        let currentQuestionAttempts = 0;
+        let isCurrentSolved = false;
+        let records = {};
+
+        // 미국 억양(70% 이상) 중심 + 남·여/미국·영국 믹스 보이스 풀
+        let voicePool = [];
+
+        const FALLBACK_VOICES = [
+            { lang: "en-US", pitch: 1.14, rate: 0.96, voice: null },
+            { lang: "en-US", pitch: 0.85, rate: 0.97, voice: null },
+            { lang: "en-GB", pitch: 1.10, rate: 0.95, voice: null },
+            { lang: "en-GB", pitch: 0.86, rate: 0.95, voice: null }
+        ];
+
+        function buildVoicePool() {
+            if (!("speechSynthesis" in window)) {
+                voicePool = FALLBACK_VOICES;
+                return;
+            }
+
+            const allVoices = window.speechSynthesis.getVoices() || [];
+            const enVoices = allVoices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("en"));
+            const usVoices = enVoices.filter((v) => v.lang.toLowerCase().includes("us"));
+            const gbVoices = enVoices.filter((v) => v.lang.toLowerCase().includes("gb") || v.lang.toLowerCase().includes("uk"));
+
+            const usF = usVoices[0] || enVoices[0] || null;
+            const usM = usVoices[1] || usVoices[0] || enVoices[1] || usF;
+            const gbF = gbVoices[0] || usF;
+            const gbM = gbVoices[1] || gbVoices[0] || usM;
+
+            // 10개 슬롯 중 7개 이상(70%)을 미국 억양으로 배치
+            voicePool = [
+                { lang: usF ? usF.lang : "en-US", pitch: 1.15, rate: 0.96, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.84, rate: 0.97, voice: usM },
+                { lang: gbF ? gbF.lang : "en-GB", pitch: 1.12, rate: 0.95, voice: gbF },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.08, rate: 0.95, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.90, rate: 0.96, voice: usM },
+                { lang: gbM ? gbM.lang : "en-GB", pitch: 0.85, rate: 0.95, voice: gbM },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.18, rate: 0.97, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.82, rate: 0.95, voice: usM },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.10, rate: 0.96, voice: usF },
+                { lang: gbF ? gbF.lang : "en-GB", pitch: 1.06, rate: 0.95, voice: gbF }
+            ];
+        }
+
+        function getPairForQuestion(qIdx) {
+            const qVoice = voicePool[(qIdx * 2) % voicePool.length] || FALLBACK_VOICES[0];
+            const cVoice = voicePool[(qIdx * 2 + 1) % voicePool.length] || FALLBACK_VOICES[1];
+            return { q: qVoice, c: cVoice };
+        }
+
+        let isSequencePlaying = false;
+        let sequenceToken = 0;
+        let isShadowingRunning = false;
+        let shadowingToken = 0;
+
+        const quizView = document.getElementById("quiz-view");
+        const resultView = document.getElementById("result-view");
+        const shadowingView = document.getElementById("shadowing-view");
+
+        const progressIndicator = document.getElementById("progress-indicator");
+        const questionTextEl = document.getElementById("question-text");
+        const speakQuestionBtn = document.getElementById("speak-question-btn");
+        const playAllBtn = document.getElementById("play-all-btn");
+        const toggleScriptBtn = document.getElementById("toggle-script-btn");
+        const choicesContainer = document.getElementById("choices-container");
+        const feedbackBox = document.getElementById("feedback-box");
+        const feedbackHeadline = document.getElementById("feedback-headline");
+        const explanationDetail = document.getElementById("explanation-detail");
+        const nextQuestionBtn = document.getElementById("next-question-btn");
+
+        function stopAllAudio() {
+            sequenceToken++;
+            shadowingToken++;
+            isSequencePlaying = false;
+            isShadowingRunning = false;
+            playAllBtn.classList.remove("playing");
+            playAllBtn.textContent = "▶ 문제 재생";
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+        }
+
+        function speakWithProfile(text, profile) {
+            return new Promise((resolve) => {
+                if (!("speechSynthesis" in window)) {
+                    resolve();
+                    return;
+                }
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = profile.lang || "en-US";
+                utterance.pitch = profile.pitch || 1.0;
+                utterance.rate = profile.rate || 0.96;
+                if (profile.voice) {
+                    utterance.voice = profile.voice;
+                }
+                utterance.onend = () => resolve();
+                utterance.onerror = () => resolve();
+                window.speechSynthesis.speak(utterance);
+            });
+        }
+
+        function sleep(ms) {
+            return new Promise((resolve) => setTimeout(resolve, ms));
+        }
+
+        async function speakChoiceWithGap(key, text, profile, myToken) {
+            await speakWithProfile(`(${key})`, profile);
+            if (myToken !== undefined && myToken !== sequenceToken) return;
+            await sleep(320);
+            if (myToken !== undefined && myToken !== sequenceToken) return;
+            await speakWithProfile(text, profile);
+        }
+
+        async function playQuestionSequence() {
+            if (isSequencePlaying) {
+                stopAllAudio();
+                return;
+            }
+            stopAllAudio();
+            isSequencePlaying = true;
+            const myToken = sequenceToken;
+            playAllBtn.classList.add("playing");
+            playAllBtn.textContent = "■ 재생 중지";
+
+            const q = activeQuestionPool[currentIndex];
+            const pair = getPairForQuestion(currentIndex);
+
+            await speakWithProfile(q.question, pair.q);
+            if (myToken !== sequenceToken) return;
+            await sleep(500);
+
+            const keys = ["A", "B", "C"];
+            for (let i = 0; i < keys.length; i++) {
+                if (myToken !== sequenceToken) return;
+                const k = keys[i];
+                await speakChoiceWithGap(k, q.choices[k], pair.c, myToken);
+                if (myToken !== sequenceToken) return;
+                if (i < keys.length - 1) {
+                    await sleep(420);
+                }
+            }
+
+            if (myToken === sequenceToken) {
+                isSequencePlaying = false;
+                playAllBtn.classList.remove("playing");
+                playAllBtn.textContent = "▶ 문제 재생";
+            }
+        }
+
+        function applyBlurState() {
+            const clsAdd = scriptRevealed ? "revealed-text" : "blurred-text";
+            const clsRemove = scriptRevealed ? "blurred-text" : "revealed-text";
+
+            questionTextEl.classList.remove(clsRemove);
+            questionTextEl.classList.add(clsAdd);
+
+            document.querySelectorAll(".choice-label-text").forEach((el) => {
+                el.classList.remove(clsRemove);
+                el.classList.add(clsAdd);
+            });
+
+            toggleScriptBtn.textContent = scriptRevealed ? "스크립트 가리기" : "스크립트 보기";
+        }
+
+        function renderQuestion() {
+            stopAllAudio();
+            const q = activeQuestionPool[currentIndex];
+            scriptRevealed = false;
+            currentQuestionAttempts = 0;
+            isCurrentSolved = false;
+
+            progressIndicator.textContent = `문제 ${currentIndex + 1} / ${activeQuestionPool.length}`;
+            questionTextEl.textContent = q.question;
+            applyBlurState();
+
+            feedbackBox.className = "feedback-box";
+            feedbackHeadline.textContent = "";
+            explanationDetail.innerHTML = "";
+
+            choicesContainer.innerHTML = "";
+            ["A", "B", "C"].forEach((key) => {
+                const row = document.createElement("div");
+                row.className = "choice-row";
+
+                const speakBtn = document.createElement("button");
+                speakBtn.type = "button";
+                speakBtn.className = "speaker-btn";
+                speakBtn.textContent = "🔊";
+                speakBtn.setAttribute("aria-label", `보기 ${key} 듣기`);
+                speakBtn.title = `보기 ${key} 듣기`;
+                speakBtn.addEventListener("click", async (e) => {
+                    e.stopPropagation();
+                    stopAllAudio();
+                    const pair = getPairForQuestion(currentIndex);
+                    await speakChoiceWithGap(key, q.choices[key], pair.c);
+                });
+
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "choice-btn";
+                btn.dataset.choice = key;
+                btn.innerHTML = `
+                    <span>(${key})</span>
+                    <span class="choice-label-text blurred-text">${q.choices[key]}</span>
+                `;
+                btn.addEventListener("click", () => handleChoiceClick(key, btn));
+
+                row.appendChild(speakBtn);
+                row.appendChild(btn);
+                choicesContainer.appendChild(row);
+            });
+
+            nextQuestionBtn.textContent =
+                currentIndex === activeQuestionPool.length - 1 ? "결과 보기 →" : "다음 문제 →";
+        }
+
+        function renderAnswerExplanationHtml(q) {
+            return `
+                <p><strong>질문 해석:</strong> ${q.questionKo}</p>
+                <p><strong>정답 해석:</strong> (${q.answer}) ${q.choices[q.answer]} — ${q.choicesKo[q.answer]}</p>
+                <p><strong>해설:</strong> ${q.explanation}</p>
+            `;
+        }
+
+        function handleChoiceClick(selectedKey, btnEl) {
+            if (isSequencePlaying) {
+                stopAllAudio();
+            }
+            if (isCurrentSolved) return;
+
+            const q = activeQuestionPool[currentIndex];
+            currentQuestionAttempts += 1;
+
+            if (selectedKey === q.answer) {
+                isCurrentSolved = true;
+                btnEl.classList.remove("wrong");
+                btnEl.classList.add("correct");
+
+                scriptRevealed = true;
+                applyBlurState();
+
+                const prev = records[q.id];
+                const totalAttempts = (prev ? prev.attempts : 0) + currentQuestionAttempts;
+                const solvedAttempt = prev && prev.solvedOnAttempt ? prev.solvedOnAttempt : currentQuestionAttempts;
+
+                records[q.id] = {
+                    attempts: totalAttempts,
+                    solvedOnAttempt: solvedAttempt,
+                    isWrongFinal: false
+                };
+
+                feedbackBox.className = "feedback-box correct show";
+                feedbackHeadline.textContent = "와우~ 정답입니다~ 짝짝짝~!!";
+                explanationDetail.innerHTML = renderAnswerExplanationHtml(q);
+            } else {
+                btnEl.classList.add("wrong");
+                records[q.id] = {
+                    attempts: (records[q.id] ? records[q.id].attempts : 0) + 1,
+                    solvedOnAttempt: records[q.id] ? records[q.id].solvedOnAttempt : null,
+                    isWrongFinal: true
+                };
+
+                feedbackBox.className = "feedback-box wrong show";
+                if (currentQuestionAttempts >= 2) {
+                    isCurrentSolved = true;
+                    scriptRevealed = true;
+                    applyBlurState();
+
+                    const correctBtn = choicesContainer.querySelector(`.choice-btn[data-choice="${q.answer}"]`);
+                    if (correctBtn) {
+                        correctBtn.classList.add("correct");
+                    }
+
+                    feedbackHeadline.textContent = "Oops! 오답입니다. 정답과 해설을 확인해 보세요.";
+                    explanationDetail.innerHTML = renderAnswerExplanationHtml(q);
+                } else {
+                    feedbackHeadline.textContent = "Oops! 다시 도전해 보세요";
+                    explanationDetail.innerHTML = `<p>질문에서 제시한 선택지 중 가장 적절한 응답을 다시 골라보세요.</p>`;
+                }
+            }
+        }
+
+        function showResultView() {
+            stopAllAudio();
+            quizView.style.display = "none";
+            shadowingView.style.display = "none";
+            resultView.style.display = "block";
+
+            const total = activeQuestionPool.length;
+            let firstCount = 0;
+            let secondCount = 0;
+            let wrongCount = 0;
+
+            activeQuestionPool.forEach((q) => {
+                const rec = records[q.id];
+                if (!rec || rec.isWrongFinal || !rec.solvedOnAttempt) {
+                    wrongCount += 1;
+                } else if (rec.solvedOnAttempt === 1) {
+                    firstCount += 1;
+                } else {
+                    secondCount += 1;
+                }
+            });
+
+            const correctTotal = firstCount + secondCount;
+            const correctRate = Math.round((correctTotal / total) * 100);
+            const wrongRate = Math.round((wrongCount / total) * 100);
+
+            const firstPct = (firstCount / total) * 100;
+            const secondPct = (secondCount / total) * 100;
+            const wrongPct = (wrongCount / total) * 100;
+
+            document.getElementById("result-summary-text").textContent =
+                `총 ${total}문항 중 ${correctTotal}문항 정답(1차 ${firstCount}문항, 2차 이후 ${secondCount}문항), ${wrongCount}문항 오답입니다.`;
+
+            document.getElementById("stat-correct-rate").textContent = `${correctRate}%`;
+            document.getElementById("stat-wrong-rate").textContent = `${wrongRate}%`;
+            document.getElementById("stat-attempt-split").textContent = `${firstCount} / ${secondCount}`;
+
+            document.getElementById("bar-first").style.width = `${firstPct}%`;
+            document.getElementById("bar-second").style.width = `${secondPct}%`;
+            document.getElementById("bar-wrong").style.width = `${wrongPct}%`;
+
+            document.getElementById("legend-first").textContent =
+                `1차 시도 정답: ${firstCount}문항 (${Math.round(firstPct)}%)`;
+            document.getElementById("legend-second").textContent =
+                `2차 시도 정답: ${secondCount}문항 (${Math.round(secondPct)}%)`;
+            document.getElementById("legend-wrong").textContent =
+                `오답: ${wrongCount}문항 (${Math.round(wrongPct)}%)`;
+        }
+
+        function startQuiz(pool, resetAllRecords = true) {
+            stopAllAudio();
+            if (resetAllRecords) {
+                records = {};
+            } else {
+                pool.forEach((q) => {
+                    records[q.id] = {
+                        attempts: 0,
+                        solvedOnAttempt: null,
+                        isWrongFinal: true
+                    };
+                });
+            }
+            activeQuestionPool = pool;
+            currentIndex = 0;
+            resultView.style.display = "none";
+            shadowingView.style.display = "none";
+            quizView.style.display = "block";
+            renderQuestion();
+        }
+
+        function openShadowingView() {
+            stopAllAudio();
+            resultView.style.display = "none";
+            quizView.style.display = "none";
+            shadowingView.style.display = "block";
+
+            const listEl = document.getElementById("shadowing-list");
+            const statusEl = document.getElementById("shadowing-status");
+            statusEl.textContent = "";
+            listEl.innerHTML = "";
+
+            activeQuestionPool.forEach((q, idx) => {
+                const ansText = q.choices[q.answer];
+                const card = document.createElement("div");
+                card.className = "shadowing-item";
+                card.id = `shadow-card-${idx}`;
+
+                card.innerHTML = `
+                    <div class="shadowing-item-header">
+                        <span class="shadowing-num">문항 ${idx + 1}</span>
+                        <div class="shadowing-item-btns">
+                            <button type="button" class="btn btn-script btn-sm toggle-vis-btn" data-target="lines-${idx}">보이기/감추기</button>
+                            <button type="button" class="btn btn-secondary btn-sm speak-pair-btn" data-idx="${idx}">▶ 이 문항 따라 읽기</button>
+                        </div>
+                    </div>
+                    <div class="shadowing-lines" id="lines-${idx}">
+                        <p>Q. ${q.question}</p>
+                        <p>A. ${ansText}</p>
+                    </div>
+                `;
+
+                const toggleBtn = card.querySelector(".toggle-vis-btn");
+                const linesBox = card.querySelector(`#lines-${idx}`);
+                toggleBtn.addEventListener("click", () => {
+                    linesBox.classList.toggle("hidden-sentence");
+                });
+
+                const pairBtn = card.querySelector(".speak-pair-btn");
+                pairBtn.addEventListener("click", () => {
+                    runShadowingForItem(idx, false);
+                });
+
+                listEl.appendChild(card);
+            });
+        }
+
+        async function runShadowingForItem(idx, partOfFullSequence) {
+            if (!partOfFullSequence) {
+                stopAllAudio();
+                isShadowingRunning = true;
+            }
+            const myToken = shadowingToken;
+            const q = activeQuestionPool[idx];
+            const ansText = q.choices[q.answer];
+            const cardEl = document.getElementById(`shadow-card-${idx}`);
+            const statusEl = document.getElementById("shadowing-status");
+
+            document.querySelectorAll(".shadowing-item").forEach((el) => el.classList.remove("speaking-active"));
+            if (cardEl) cardEl.classList.add("speaking-active");
+
+            const pair = getPairForQuestion(idx);
+
+            statusEl.textContent = `[문항 ${idx + 1}] 질문을 듣고 따라 읽어보세요...`;
+            await speakWithProfile(q.question, pair.q);
+            if (myToken !== shadowingToken) return;
+
+            statusEl.textContent = `[문항 ${idx + 1}] 질문 따라 읽기 시간 (소리 내어 따라 읽어보세요)`;
+            await sleep(2400);
+            if (myToken !== shadowingToken) return;
+
+            statusEl.textContent = `[문항 ${idx + 1}] 정답을 듣고 따라 읽어보세요...`;
+            await speakWithProfile(ansText, pair.c);
+            if (myToken !== shadowingToken) return;
+
+            statusEl.textContent = `[문항 ${idx + 1}] 정답 따라 읽기 시간 (소리 내어 따라 읽어보세요)`;
+            await sleep(2400);
+            if (myToken !== shadowingToken) return;
+
+            if (cardEl) cardEl.classList.remove("speaking-active");
+            if (!partOfFullSequence && myToken === shadowingToken) {
+                isShadowingRunning = false;
+                statusEl.textContent = "따라 읽기 완료!";
+            }
+        }
+
+        async function runAllShadowing() {
+            if (isShadowingRunning) {
+                stopAllAudio();
+                document.querySelectorAll(".shadowing-item").forEach((el) => el.classList.remove("speaking-active"));
+                document.getElementById("shadowing-status").textContent = "따라 읽기를 중지했습니다.";
+                return;
+            }
+
+            stopAllAudio();
+            isShadowingRunning = true;
+            const myToken = shadowingToken;
+            const fullBtn = document.getElementById("shadowing-play-all-btn");
+            fullBtn.textContent = "■ 따라 읽기 중지";
+
+            for (let i = 0; i < activeQuestionPool.length; i++) {
+                if (myToken !== shadowingToken) break;
+                await runShadowingForItem(i, true);
+                if (myToken !== shadowingToken) break;
+                await sleep(600);
+            }
+
+            if (myToken === shadowingToken) {
+                isShadowingRunning = false;
+                fullBtn.textContent = "▶ 따라 읽기";
+                document.querySelectorAll(".shadowing-item").forEach((el) => el.classList.remove("speaking-active"));
+                document.getElementById("shadowing-status").textContent = "전체 문항 따라 읽기 훈련이 끝났습니다!";
+            }
+        }
+
+        playAllBtn.addEventListener("click", playQuestionSequence);
+
+        speakQuestionBtn.addEventListener("click", async () => {
+            stopAllAudio();
+            const pair = getPairForQuestion(currentIndex);
+            await speakWithProfile(activeQuestionPool[currentIndex].question, pair.q);
+        });
+
+        toggleScriptBtn.addEventListener("click", () => {
+            scriptRevealed = !scriptRevealed;
+            applyBlurState();
+        });
+
+        nextQuestionBtn.addEventListener("click", () => {
+            if (currentIndex < activeQuestionPool.length - 1) {
+                currentIndex += 1;
+                renderQuestion();
+            } else {
+                showResultView();
+            }
+        });
+
+        document.getElementById("retry-all-btn").addEventListener("click", () => {
+            startQuiz([...QUESTIONS], true);
+        });
+
+        document.getElementById("retry-wrong-btn").addEventListener("click", () => {
+            const wrongPool = QUESTIONS.filter((q) => {
+                const rec = records[q.id];
+                return !rec || rec.isWrongFinal || !rec.solvedOnAttempt;
+            });
+
+            if (wrongPool.length === 0) {
+                alert("틀린 문제가 없습니다! 전체 문제를 다시 풀어보세요.");
+                return;
+            }
+            startQuiz(wrongPool, false);
+        });
+
+        document.getElementById("start-shadowing-btn").addEventListener("click", openShadowingView);
+        document.getElementById("back-to-result-btn").addEventListener("click", showResultView);
+        document.getElementById("shadowing-play-all-btn").addEventListener("click", runAllShadowing);
+
+        buildVoicePool();
+        if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
+            window.speechSynthesis.addEventListener("voiceschanged", buildVoicePool);
+        }
+
+        renderQuestion();
+    </script>
+</body>
+</html>

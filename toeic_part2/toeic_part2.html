@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>토익 Part 2 마스터 - English Easy~</title>
+    <!-- 모던 웹폰트 (Plus Jakarta Sans + Pretendard) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+    <style>
+        /* 기본 초기화 및 모던 폰트 설정 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.6;
+            letter-spacing: -0.018em;
+        }
+
+        /* 상단 헤더 (네비게이션) */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 16px 24px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 720px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .home-link {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 8px 14px;
+            border-radius: 8px;
+            background-color: #f1f5f9;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .home-link:hover {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .brand-logo {
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: #2563eb;
+            letter-spacing: -0.025em;
+        }
+
+        /* 메인 컨테이너 */
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 32px 20px 60px;
+        }
+
+        /* 슬로건 & 프로필 섹션 */
+        .hero-section {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 36px 24px;
+            text-align: center;
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
+            margin-bottom: 32px;
+        }
+
+        .catchphrase {
+            font-size: 1.55rem;
+            font-weight: 800;
+            line-height: 1.42;
+            letter-spacing: -0.025em;
+            margin-bottom: 28px;
+            word-break: keep-all;
+        }
+
+        .catchphrase span {
+            color: #fde047;
+        }
+
+        .profile-box {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.12);
+            padding: 16px 28px;
+            border-radius: 16px;
+            backdrop-filter: blur(4px);
+        }
+
+        .profile-img {
+            width: 88px;
+            height: 88px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+            background-color: #cbd5e1;
+            margin-bottom: 10px;
+        }
+
+        .instructor-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            letter-spacing: -0.015em;
+        }
+
+        /* 테스트 항목 리스트 섹션 */
+        .test-section-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #334155;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+            padding-left: 4px;
+        }
+
+        .test-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .test-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #ffffff;
+            padding: 20px 24px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: #1e293b;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+        }
+
+        .test-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(37, 99, 235, 0.1);
+            border-color: #3b82f6;
+        }
+
+        .test-info {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .test-badge {
+            background-color: #eff6ff;
+            color: #2563eb;
+            font-weight: 800;
+            font-size: 0.85rem;
+            letter-spacing: 0.01em;
+            padding: 6px 10px;
+            border-radius: 8px;
+        }
+
+        .test-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+        }
+
+        .arrow-icon {
+            color: #94a3b8;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.2s, color 0.2s;
+        }
+
+        .test-card:hover .arrow-icon {
+            color: #2563eb;
+            transform: translateX(4px);
+        }
+
+        /* 모바일 화면 대응 */
+        @media (max-width: 480px) {
+            .catchphrase {
+                font-size: 1.28rem;
+            }
+            .test-card {
+                padding: 18px 18px;
+            }
+            .test-title {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 상단 네비게이션 -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="home-link">← 메인으로</a>
+            <div class="brand-logo">English Easy~</div>
+        </div>
+    </header>
+
+    <!-- 메인 본문 -->
+    <main>
+        <!-- 슬로건 및 프로필 영역 -->
+        <section class="hero-section">
+            <h1 class="catchphrase">
+                주고 받고 묻고 답하고<br>
+                팟2를 정복하면<br>
+                <span>팟3,4는 자동으로 정복!</span>
+            </h1>
+
+            <div class="profile-box">
+                <img src="remove_background_2.png" alt="영어 Master 주대명 프로필 사진" class="profile-img" onerror="this.src='https://via.placeholder.com/150/e2e8f0/475569?text=Photo'">
+                <div class="instructor-name">영어 Master 주대명</div>
+            </div>
+        </section>
+
+        <!-- 테스트 항목 리스트 -->
+        <section>
+            <h2 class="test-section-title">유형별 실전 연습 선택</h2>
+            <div class="test-list">
+                <!-- 1. 의문사 의문문 1 -->
+                <a href="test_wh1.html" class="test-card">
+                    <div class="test-info">
+                        <span class="test-badge">STEP 01</span>
+                        <span class="test-title">의문사 의문문 1 (what/who/which)</span>
+                    </div>
+                    <span class="arrow-icon">→</span>
+                </a>
+
+                <!-- 2. 의문사 의문문 2 -->
+                <a href="test_wh2.html" class="test-card">
+                    <div class="test-info">
+                        <span class="test-badge">STEP 02</span>
+                        <span class="test-title">의문사 의문문 2 (when/where/how/why)</span>
+                    </div>
+                    <span class="arrow-icon">→</span>
+                </a>
+
+                <!-- 3. 일반 의문문 -->
+                <a href="test_yesno.html" class="test-card">
+                    <div class="test-info">
+                        <span class="test-badge">STEP 03</span>
+                        <span class="test-title">일반 의문문</span>
+                    </div>
+                    <span class="arrow-icon">→</span>
+                </a>
+
+                <!-- 4. 부정/부가 의문문 -->
+                <a href="test_neg_tag.html" class="test-card">
+                    <div class="test-info">
+                        <span class="test-badge">STEP 04</span>
+                        <span class="test-title">부정/부가 의문문</span>
+                    </div>
+                    <span class="arrow-icon">→</span>
+                </a>
+
+                <!-- 5. 평서문 -->
+                <a href="test_statement.html" class="test-card">
+                    <div class="test-info">
+                        <span class="test-badge">STEP 05</span>
+                        <span class="test-title">평서문</span>
+                    </div>
+                    <span class="arrow-icon">→</span>
+                </a>
+
+                <!-- 6. 선택 의문문 -->
+                <a href="test_choice.html" class="test-card">
+                    <div class="test-info">
+                        <span class="test-badge">STEP 06</span>
+                        <span class="test-title">선택 의문문</span>
+                    </div>
+                    <span class="arrow-icon">→</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
+```[cite: 1]
+
+<FollowUp label="선택 의문문 링크 파일명이나 다른 메뉴 추가가 필요하신가요?" query="toeic_part2.html에서 선택 의문문 링크 파일명을 다른 이름으로 바꾸거나, 추가하고 싶은 다른 단계가 있으면 알려줘."/>
