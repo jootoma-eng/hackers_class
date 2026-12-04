@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실내 사진 - 토익 Part 1 마스터 - English Easy~</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.6;
+            letter-spacing: -0.018em;
+        }
+
+        /* 상단 네비게이션 */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 14px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            font-size: 0.88rem;
+            padding: 7px 12px;
+            border-radius: 8px;
+            background-color: #f1f5f9;
+            transition: background-color 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .brand-logo {
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: #2563eb;
+            letter-spacing: -0.025em;
+            white-space: nowrap;
+        }
+
+        /* 메인 컨테이너 */
+        main {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 28px 20px 80px;
+        }
+
+        /* 히어로 & 프로필 */
+        .hero-section {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
+            margin-bottom: 24px;
+        }
+
+        .catchphrase {
+            font-size: 1.42rem;
+            font-weight: 800;
+            line-height: 1.42;
+            letter-spacing: -0.025em;
+            margin-bottom: 22px;
+            word-break: keep-all;
+        }
+
+        .catchphrase span {
+            color: #fde047;
+        }
+
+        .profile-box {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.14);
+            padding: 14px 26px;
+            border-radius: 16px;
+            backdrop-filter: blur(4px);
+        }
+
+        .profile-img {
+            width: 82px;
+            height: 82px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top center;
+            border: 3px solid #ffffff;
+            background-color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+
+        .instructor-name {
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        /* 문제 카드 */
+        .panel-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+            margin-bottom: 20px;
+        }
+
+        .top-meta-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .category-pill {
+            background-color: #eff6ff;
+            color: #2563eb;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+        }
+
+        .progress-text {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .directions-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #2563eb;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 18px;
+            word-break: keep-all;
+        }
+
+        /* 가로/세로 구분 사진 영역 */
+        .photo-wrapper {
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background-color: #eef2f6;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .photo-wrapper img {
+            display: block;
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        .photo-wrapper.is-landscape img {
+            width: 100%;
+            height: auto;
+            max-height: 440px;
+        }
+
+        .photo-wrapper.is-portrait img {
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            max-height: 520px;
+        }
+
+        /* 사진 바로 아래 추가되는 possible answers 영역 */
+        .photo-extra-panel {
+            display: none;
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-bottom: 16px;
+        }
+
+        .photo-extra-panel.show {
+            display: block;
+        }
+
+        .photo-extra-title {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: #1e40af;
+            margin-bottom: 12px;
+        }
+
+        .extra-sentence-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .extra-sentence-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #ffffff;
+            border: 1px solid #dbeafe;
+            border-radius: 10px;
+            padding: 10px 12px;
+        }
+
+        .extra-sentence-text {
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .extra-sentence-sub {
+            display: block;
+            font-size: 0.86rem;
+            font-weight: 500;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        /* 사진 밑 컨트롤 버튼 */
+        .media-controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+
+        .btn {
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            padding: 10px 16px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .btn-play {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .btn-play:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-play.playing {
+            background-color: #dc2626;
+        }
+
+        .btn-toggle {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+
+        .btn-toggle:hover {
+            background-color: #cbd5e1;
+        }
+
+        .btn-possible {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #93c5fd;
+        }
+
+        .btn-possible:hover {
+            background-color: #dbeafe;
+        }
+
+        .btn-next {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+
+        .btn-next:hover {
+            background-color: #1e293b;
+        }
+
+        /* 보기 리스트 */
+        .choices-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .choice-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .speaker-btn {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            width: 38px;
+            height: 38px;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: background-color 0.18s ease, border-color 0.18s ease;
+        }
+
+        .speaker-btn:hover {
+            background-color: #e2e8f0;
+            border-color: #94a3b8;
+        }
+
+        .choice-btn {
+            flex: 1;
+            text-align: left;
+            background-color: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 1.03rem;
+            font-weight: 600;
+            color: #1e293b;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .choice-btn:hover:not(:disabled) {
+            border-color: #2563eb;
+            background-color: #f8fafc;
+        }
+
+        .choice-btn.correct {
+            border-color: #16a34a;
+            background-color: #f0fdf4;
+            color: #14532d;
+        }
+
+        .choice-btn.wrong {
+            border-color: #dc2626;
+            background-color: #fef2f2;
+            color: #7f1d1d;
+        }
+
+        .blurred-text {
+            filter: blur(7px);
+            opacity: 0.45;
+            user-select: none;
+            transition: filter 0.25s ease, opacity 0.25s ease;
+        }
+
+        .revealed-text {
+            filter: none;
+            opacity: 1;
+            user-select: text;
+        }
+
+        /* 피드백 및 해설 */
+        .feedback-box {
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-top: 10px;
+            display: none;
+        }
+
+        .feedback-box.show {
+            display: block;
+        }
+
+        .feedback-box.correct {
+            background-color: #f0fdf4;
+            border: 1px solid #86efac;
+        }
+
+        .feedback-box.wrong {
+            background-color: #fef2f2;
+            border: 1px solid #fca5a5;
+        }
+
+        .feedback-headline {
+            font-size: 1.08rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .feedback-box.correct .feedback-headline {
+            color: #15803d;
+        }
+
+        .feedback-box.wrong .feedback-headline {
+            color: #b91c1c;
+        }
+
+        .explanation-detail {
+            font-size: 0.95rem;
+            color: #1e293b;
+            line-height: 1.65;
+        }
+
+        .explanation-detail p {
+            margin-bottom: 8px;
+        }
+
+        .explanation-detail p:last-child {
+            margin-bottom: 0;
+        }
+
+        .possible-trigger-wrap {
+            margin-top: 12px;
+            display: none;
+        }
+
+        .possible-trigger-wrap.show {
+            display: block;
+        }
+
+        .bottom-actions {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .status-note {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #64748b;
+        }
+
+        @media (max-width: 600px) {
+            .catchphrase {
+                font-size: 1.2rem;
+            }
+            .choice-btn {
+                font-size: 0.96rem;
+                padding: 12px 14px;
+            }
+            .photo-wrapper.is-portrait img {
+                max-height: 440px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="nav-left">
+                <a href="index.html" class="nav-link">메인으로</a>
+                <a href="toeic_part1/toeic_part1.html" class="nav-link">테스트 목록으로</a>
+            </div>
+            <div class="brand-logo">English Easy~</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1 class="catchphrase">
+                Picture Describing!<br>
+                <span>토익 팟1은 물론 토익 스피킹까지 완벽 대비~!</span>
+            </h1>
+            <div class="profile-box">
+                <img src="remove_background_2.png" alt="영어 Master 주대명 프로필 사진" class="profile-img" onerror="this.src='https://via.placeholder.com/150/e2e8f0/475569?text=Photo'">
+                <div class="instructor-name">영어 Master 주대명</div>
+            </div>
+        </section>
+
+        <section class="panel-card">
+            <div class="top-meta-bar">
+                <span class="category-pill">실내 사진 · 실전 연습</span>
+                <span class="progress-text" id="progress-text">문제 1 / 14</span>
+            </div>
+
+            <div class="directions-box">
+                Directions: 문장을 듣고 주어진 사진에 대한 적절한 묘사를 고르세요.
+            </div>
+
+            <div class="photo-wrapper is-landscape" id="photo-wrapper">
+                <img id="question-photo" src="toeic_p1_images/indoors_1.jpg" alt="실내 사진 문제 이미지">
+            </div>
+
+            <!-- 사진 바로 아래 노출되는 possible answers 영역 -->
+            <div class="photo-extra-panel" id="photo-extra-panel">
+                <div class="photo-extra-title">Possible Answers · 정답 및 추가 묘사 표현</div>
+                <div class="extra-sentence-list" id="extra-sentence-list"></div>
+            </div>
+
+            <div class="media-controls">
+                <button type="button" class="btn btn-play" id="play-question-btn">▶ 문제 재생</button>
+                <button type="button" class="btn btn-toggle" id="toggle-visibility-btn">보이기/감추기</button>
+            </div>
+
+            <div class="choices-list" id="choices-list"></div>
+
+            <div class="feedback-box" id="feedback-box">
+                <div class="feedback-headline" id="feedback-headline"></div>
+                <div class="explanation-detail" id="explanation-detail"></div>
+                <div class="possible-trigger-wrap" id="possible-trigger-wrap">
+                    <button type="button" class="btn btn-possible" id="possible-answers-btn">possible answers</button>
+                </div>
+            </div>
+
+            <div class="bottom-actions">
+                <span class="status-note" id="status-note">시도 횟수: 0 / 2</span>
+                <button type="button" class="btn btn-next" id="next-btn">다음 문제 →</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const PART1_QUESTIONS = [
+            {
+                id: 1,
+                image: "toeic_p1_images/indoors_1.jpg",
+                choices: {
+                    A: "A clerk is weighing fruit on a hanging scale.",
+                    B: "Produce is arranged on shelves below hanging signs.",
+                    C: "Shoppers are pushing carts along a narrow aisle.",
+                    D: "A wooden ladder leans against a wall of fruit."
+                },
+                choicesKo: {
+                    A: "직원이 매달린 저울로 과일의 무게를 재고 있다.",
+                    B: "걸려 있는 안내판 아래 선반에 농산물이 진열되어 있다.",
+                    C: "쇼핑객들이 좁은 통로를 따라 카트를 밀고 있다.",
+                    D: "나무 사다리가 과일 벽에 기대어 있다."
+                },
+                answer: "B",
+                explanation: "천장에서 내려온 칠판 안내판 아래 단이 나뉜 진열대에 호박·배·사과·망고 등 과일과 농산물이 진열되어 있으므로 (B)가 정답입니다. (A)는 왼쪽에 매달린 저울을 활용한 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Produce is arranged on shelves below hanging signs.",
+                        ko: "걸려 있는 안내판 아래 선반에 농산물이 진열되어 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Chalkboard signs hang above displays of fresh fruit and squash.",
+                        ko: "신선한 과일과 호박 진열대 위에 칠판 표지판들이 걸려 있다."
+                    },
+                    {
+                        en: "A hanging scale is visible near the left side of the store.",
+                        ko: "매장 왼쪽 근처에 매달린 저울이 보인다."
+                    }
+                ]
+            },
+            {
+                id: 2,
+                image: "toeic_p1_images/indoors_2.jpg",
+                choices: {
+                    A: "Passengers are standing in a crowded ticket line.",
+                    B: "A driver is opening the rear doors of a van.",
+                    C: "People are seated inside a transit vehicle.",
+                    D: "Luggage is stacked along the center aisle of a bus."
+                },
+                choicesKo: {
+                    A: "승객들이 붐비는 매표 대기줄에 서 있다.",
+                    B: "운전자가 밴 차량의 뒷문을 열고 있다.",
+                    C: "사람들이 대중교통 차량 내부에 앉아 있다.",
+                    D: "버스 중앙 통로를 따라 짐이 쌓여 있다."
+                },
+                answer: "C",
+                explanation: "손잡이 기둥과 좌석이 있는 버스 내부에서 여러 승객이 좌석에 앉아 있는 모습이므로 (C)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "People are seated inside a transit vehicle.",
+                        ko: "사람들이 대중교통 차량 내부에 앉아 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Vertical metal poles stand along the aisle of a bus.",
+                        ko: "버스 통로를 따라 수직 금속 기둥들이 서 있다."
+                    },
+                    {
+                        en: "Several passengers are riding inside a bus with large windows.",
+                        ko: "큰 창문이 있는 버스 안에 여러 승객이 타고 있다."
+                    }
+                ]
+            },
+            {
+                id: 3,
+                image: "toeic_p1_images/indoors_3.jpg",
+                choices: {
+                    A: "People are riding an escalator inside a building.",
+                    B: "A worker is mopping a tiled floor near a staircase.",
+                    C: "Shoppers are carrying boxes out of an elevator.",
+                    D: "A woman is sitting on a bench reading a newspaper."
+                },
+                choicesKo: {
+                    A: "사람들이 건물 내부에서 에스컬레이터를 타고 있다.",
+                    B: "한 작업자가 계단 근처 타일 바닥을 대걸레로 닦고 있다.",
+                    C: "쇼핑객들이 엘리베이터 밖으로 상자를 들고 나오고 있다.",
+                    D: "한 여성이 벤치에 앉아 신문을 읽고 있다."
+                },
+                answer: "A",
+                explanation: "실내 상가·건물 안에서 여러 사람이 에스컬레이터에 올라타거나 이동하고 있으므로 (A)가 정답입니다. (D)는 오른쪽 아래에 앉아 있는 여성을 활용한 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "People are riding an escalator inside a building.",
+                        ko: "사람들이 건물 내부에서 에스컬레이터를 타고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Escalators connect levels inside a bright indoor mall.",
+                        ko: "에스컬레이터들이 밝은 실내 쇼핑몰의 층들을 연결하고 있다."
+                    },
+                    {
+                        en: "A woman is seated near the escalator on a tiled floor.",
+                        ko: "한 여성이 타일 바닥 위 에스컬레이터 근처에 앉아 있다."
+                    }
+                ]
+            },
+            {
+                id: 4,
+                image: "toeic_p1_images/indoors_4.jpg",
+                choices: {
+                    A: "A person is typing on a computer at a wooden desk.",
+                    B: "Books are stacked neatly inside a glass cabinet.",
+                    C: "A chair is pushed under a closed desk drawer.",
+                    D: "A lamp shines over papers and an open book on a desk."
+                },
+                choicesKo: {
+                    A: "한 사람이 나무 책상에서 컴퓨터를 치고 있다.",
+                    B: "책들이 유리장 안에 가지런히 쌓여 있다.",
+                    C: "의자가 닫힌 책상 서랍 아래로 밀어 넣어져 있다.",
+                    D: "스탠드 조명이 책상 위 서류들과 펼쳐진 책 위로 비치고 있다."
+                },
+                answer: "D",
+                explanation: "어두운 조명 아래 책상 위 스탠드가 켜져 있고 펼쳐진 책과 서류들이 놓여 있으며, 서랍이 열려 있고 뒤편에 악보대가 세워져 있으므로 (D)가 정답입니다. (C)는 서랍이 열린 상태와 대조되는 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A lamp shines over papers and an open book on a desk.",
+                        ko: "스탠드 조명이 책상 위 서류들과 펼쳐진 책 위로 비치고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A desk drawer is pulled open beneath stacked papers.",
+                        ko: "쌓인 서류 아래 책상 서랍 하나가 열려 있다."
+                    },
+                    {
+                        en: "Sheet music stands on a music stand near the window.",
+                        ko: "악보가 창문 근처 악보대에 세워져 있다."
+                    }
+                ]
+            },
+            {
+                id: 5,
+                image: "toeic_p1_images/indoors_5.png",
+                choices: {
+                    A: "Chairs are lined up along a carpeted hallway.",
+                    B: "Doors line the sides of a long tiled corridor.",
+                    C: "A worker is watering potted plants in a lobby.",
+                    D: "A cart is parked in front of an elevator door."
+                },
+                choicesKo: {
+                    A: "의자들이 카펫이 깔린 복도를 따라 늘어서 있다.",
+                    B: "문들이 긴 타일 복도의 양옆을 따라 늘어서 있다.",
+                    C: "한 작업자가 로비에서 화분 식물에 물을 주고 있다.",
+                    D: "카트 하나가 엘리베이터 문 앞에 세워져 있다."
+                },
+                answer: "B",
+                explanation: "타일 바닥이 깔린 긴 실내 복도 양쪽 벽을 따라 여러 개의 문이 늘어서 있고 한쪽에 의자들과 화분이 놓여 있으므로 (B)가 정답입니다. (A)는 카펫이 아닌 타일 바닥이라는 점이 다릅니다.",
+                possibleAnswers: [
+                    {
+                        en: "Doors line the sides of a long tiled corridor.",
+                        ko: "문들이 긴 타일 복도의 양옆을 따라 늘어서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A row of chairs sits against a wall in the hallway.",
+                        ko: "복도 벽 쪽에 의자 여러 개가 나란히 놓여 있다."
+                    },
+                    {
+                        en: "Ceiling lights illuminate a long indoor passage.",
+                        ko: "천장 조명이 긴 실내 통로를 비추고 있다."
+                    }
+                ]
+            },
+            {
+                id: 6,
+                image: "toeic_p1_images/indoors_6.png",
+                choices: {
+                    A: "Suitcases are stacked on a cart near a baggage claim belt.",
+                    B: "Passengers are boarding an airplane from a terminal.",
+                    C: "A worker is weighing luggage at a check-in counter.",
+                    D: "Flight attendants are walking through a security gate."
+                },
+                choicesKo: {
+                    A: "수하물 찾는 곳 벨트 근처 카트에 여행가방들이 쌓여 있다.",
+                    B: "승객들이 터미널에서 비행기에 탑승하고 있다.",
+                    C: "한 직원이 체크인 카운터에서 짐 무게를 재고 있다.",
+                    D: "승무원들이 보안 검색대를 지나 걸어가고 있다."
+                },
+                answer: "A",
+                explanation: "공항 수하물 수취대 컨베이어 벨트 옆에 여행가방과 가방들이 가득 쌓인 수하물 카트가 놓여 있고 주변에 여행객들이 있으므로 (A)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Suitcases are stacked on a cart near a baggage claim belt.",
+                        ko: "수하물 찾는 곳 벨트 근처 카트에 여행가방들이 쌓여 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Travelers are gathered around a luggage carousel in an airport.",
+                        ko: "여행객들이 공항의 수하물 컨베이어 주변에 모여 있다."
+                    },
+                    {
+                        en: "Flight information screens hang overhead in the terminal.",
+                        ko: "항공편 안내 화면들이 터미널 위쪽에 걸려 있다."
+                    }
+                ]
+            },
+            {
+                id: 7,
+                image: "toeic_p1_images/indoors_7.jpg",
+                choices: {
+                    A: "A waiter is setting plates on a dining table.",
+                    B: "Two people are seated at a table near a window.",
+                    C: "A book rests on a round table beside a chair.",
+                    D: "Potted plants are hanging from a ceiling beam."
+                },
+                choicesKo: {
+                    A: "웨이터가 식탁 위에 접시를 차리고 있다.",
+                    B: "두 사람이 창문 근처 테이블에 앉아 있다.",
+                    C: "책 한 권이 의자 옆 원형 테이블 위에 놓여 있다.",
+                    D: "화분 식물들이 천장 들보에 매달려 있다."
+                },
+                answer: "C",
+                explanation: "의자 옆 원형 테이블 위에 책이 놓여 있고 창가 턱에 화분들이 놓여 있으므로 (C)가 정답입니다. (B)와 (D)는 사진 속 요소와 다른 상황을 든 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A book rests on a round table beside a chair.",
+                        ko: "책 한 권이 의자 옆 원형 테이블 위에 놓여 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A wooden chair stands next to a round table in a sunlit room.",
+                        ko: "햇빛이 드는 방 안 원형 테이블 옆에 나무 의자가 서 있다."
+                    },
+                    {
+                        en: "Small potted plants sit along a windowsill.",
+                        ko: "작은 화분들이 창턱을 따라 놓여 있다."
+                    }
+                ]
+            },
+            {
+                id: 8,
+                image: "toeic_p1_images/indoors_8.png",
+                choices: {
+                    A: "A musician is playing an acoustic guitar on a stage.",
+                    B: "Workers are loading boxes into a delivery truck.",
+                    C: "A potted plant is hanging from a curtain rod.",
+                    D: "Cardboard boxes and a guitar are inside a room."
+                },
+                choicesKo: {
+                    A: "한 음악가가 무대에서 어쿠스틱 기타를 연주하고 있다.",
+                    B: "작업자들이 배송 트럭에 상자를 싣고 있다.",
+                    C: "화분 식물이 커튼봉에 매달려 있다.",
+                    D: "골판지 상자들과 기타가 방 안에 놓여 있다."
+                },
+                answer: "D",
+                explanation: "실내 공간에 여러 개의 이사 상자와 선반장, 어쿠스틱 기타, 접이식 사다리, 화분 등이 놓여 있으므로 (D)가 정답입니다. (A)는 기타를 연주하는 사람이 없는 상태이므로 오답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Cardboard boxes and a guitar are inside a room.",
+                        ko: "골판지 상자들과 기타가 방 안에 놓여 있다. (정답 문장)"
+                    },
+                    {
+                        en: "An acoustic guitar leans against a white shelving unit.",
+                        ko: "어쿠스틱 기타 하나가 흰색 선반장에 기대어 있다."
+                    },
+                    {
+                        en: "A potted plant sits on top of a folding stepladder.",
+                        ko: "화분 하나가 접이식 사다리 위에 놓여 있다."
+                    }
+                ]
+            },
+            {
+                id: 9,
+                image: "toeic_p1_images/indoors_9.png",
+                choices: {
+                    A: "A shopper is mopping a wet floor near a shelf.",
+                    B: "A cart holding boxes stands in a store aisle.",
+                    C: "A clerk is locking a glass display case.",
+                    D: "Customers are lining up at a checkout counter."
+                },
+                choicesKo: {
+                    A: "한 쇼핑객이 선반 근처 젖은 바닥을 대걸레로 닦고 있다.",
+                    B: "상자들을 실은 카트가 매장 통로에 서 있다.",
+                    C: "한 직원이 유리 진열장을 잠그고 있다.",
+                    D: "고객들이 계산대에 줄을 서고 있다."
+                },
+                answer: "B",
+                explanation: "스낵 진열대 앞 통로에 과자·스낵 상자들을 실은 카트가 놓여 있고 직원과 쇼핑객들이 있으므로 (B)가 정답입니다. (A)는 오른쪽 바닥의 'WET FLOOR' 표지판을 활용한 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A cart holding boxes stands in a store aisle.",
+                        ko: "상자들을 실은 카트가 매장 통로에 서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Packages of snacks are stocked on shelves in a supermarket.",
+                        ko: "스낵 포장지들이 슈퍼마켓 선반에 진열되어 있다."
+                    },
+                    {
+                        en: "A yellow wet-floor sign stands on the tiled floor.",
+                        ko: "노란색 젖은 바닥 표지판이 타일 바닥 위에 서 있다."
+                    }
+                ]
+            },
+            {
+                id: 10,
+                image: "toeic_p1_images/indoors_10.jpg",
+                choices: {
+                    A: "Two single beds are side by side in a bedroom.",
+                    B: "A skateboard is hanging from a ceiling light.",
+                    C: "A person is folding blankets on a sofa.",
+                    D: "A large television is mounted above a bed."
+                },
+                choicesKo: {
+                    A: "침실에 싱글 침대 두 개가 나란히 놓여 있다.",
+                    B: "스케이트보드 하나가 천장 조명에 매달려 있다.",
+                    C: "한 사람이 소파 위에서 담요를 개고 있다.",
+                    D: "침대 위에 대형 텔레비전이 설치되어 있다."
+                },
+                answer: "A",
+                explanation: "흰 침구가 깔린 침대 두 개가 나란히 놓여 있고 벽에 지도와 조명, 오른쪽 구석에 스케이트보드가 보이므로 (A)가 정답입니다. (D)는 침대 위 벽에 걸린 것이 TV가 아니라 지도이므로 오답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Two single beds are side by side in a bedroom.",
+                        ko: "침실에 싱글 침대 두 개가 나란히 놓여 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A map hangs on the wall above two beds.",
+                        ko: "지도 한 점이 두 침대 위 벽에 걸려 있다."
+                    },
+                    {
+                        en: "A skateboard leans against a wall near a wooden floor.",
+                        ko: "스케이트보드가 나무 바닥 근처 벽에 기대어 있다."
+                    }
+                ]
+            },
+            {
+                id: 11,
+                image: "toeic_p1_images/indoors_11.png",
+                choices: {
+                    A: "Patients are lying in rows of beds inside a hallway.",
+                    B: "A medical worker holding a tablet is speaking with a patient.",
+                    C: "A nurse is pushing a wheelchair past the reception desk.",
+                    D: "Visitors are carrying luggage through a hospital lobby."
+                },
+                choicesKo: {
+                    A: "환자들이 복도 안 침대 여러 대에 누워 있다.",
+                    B: "태블릿을 든 의료진이 환자와 이야기하고 있다.",
+                    C: "간호사가 접수 데스크 옆을 지나 휠체어를 밀고 있다.",
+                    D: "방문객들이 병원 로비를 지나 여행가방을 들고 있다."
+                },
+                answer: "B",
+                explanation: "가운을 입은 의료진이 태블릿을 들고 침대에 앉은 환자와 상담하고 있으며 뒤편에 접수 카운터와 오른쪽 대기 좌석들이 보이므로 (B)가 정답입니다[cite: 42].",
+                possibleAnswers: [
+                    {
+                        en: "A medical worker holding a tablet is speaking with a patient.",
+                        ko: "태블릿을 든 의료진이 환자와 이야기하고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "People are seated in blue chairs near a waiting area.",
+                        ko: "대기 구역 근처 파란 의자들에 사람들이 앉아 있다."
+                    },
+                    {
+                        en: "Staff members are working behind a registration counter.",
+                        ko: "직원들이 접수 카운터 뒤에서 일하고 있다."
+                    }
+                ]
+            },
+            {
+                id: 12,
+                image: "toeic_p1_images/indoors_12.jpg",
+                choices: {
+                    A: "A person is sitting at the desk typing on a keyboard.",
+                    B: "Books are piled high on top of the black chair.",
+                    C: "A computer monitor sits on a desk next to a window.",
+                    D: "Curtains are drawn shut across both windows."
+                },
+                choicesKo: {
+                    A: "한 사람이 책상에 앉아 키보드를 치고 있다.",
+                    B: "검은색 의자 위에 책들이 높이 쌓여 있다.",
+                    C: "컴퓨터 모니터가 창문 옆 책상 위에 놓여 있다.",
+                    D: "양쪽 창문 커튼이 모두 닫혀 있다."
+                },
+                answer: "C",
+                explanation: "흰 책상 위에 모니터와 스피커·키보드가 놓여 있고 옆에 창문과 의자, 침대가 배치되어 있으므로 (C)가 정답입니다. (A)는 책상 앞에 사람이 앉아 있지 않으므로 오답입니다[cite: 43].",
+                possibleAnswers: [
+                    {
+                        en: "A computer monitor sits on a desk next to a window.",
+                        ko: "컴퓨터 모니터가 창문 옆 책상 위에 놓여 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A white chair is tucked in front of a computer desk.",
+                        ko: "흰색 의자 하나가 컴퓨터 책상 앞에 놓여 있다."
+                    },
+                    {
+                        en: "A black chair with a pillow sits near a wooden floor.",
+                        ko: "쿠션이 놓인 검은색 의자가 나무 바닥 근처에 있다."
+                    }
+                ]
+            },
+            {
+                id: 13,
+                image: "toeic_p1_images/indoors_13.jpg",
+                choices: {
+                    A: "A worker is cleaning water out of a large indoor pool.",
+                    B: "Shoppers are carrying bags out of a store entrance.",
+                    C: "People are sitting along the edge of a round indoor fountain.",
+                    D: "A crowd is standing in line in front of a ticket booth."
+                },
+                choicesKo: {
+                    A: "한 작업자가 큰 실내 수영장의 물을 빼내고 있다.",
+                    B: "쇼핑객들이 매장 입구 밖으로 가방을 들고 나오고 있다.",
+                    C: "사람들이 원형 실내 분수대 가장자리를 따라 앉아 있다.",
+                    D: "군중들이 매표소 앞에 줄을 서 서 있다."
+                },
+                answer: "C",
+                explanation: "실내 통로 중앙의 원형 분수대 돌턱에 여러 사람이 걸터앉아 있고 주변에 유모차와 통행하는 사람들이 보이므로 (C)가 정답입니다[cite: 44].",
+                possibleAnswers: [
+                    {
+                        en: "People are sitting along the edge of a round indoor fountain.",
+                        ko: "사람들이 원형 실내 분수대 가장자리를 따라 앉아 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A child is seated in a stroller near the fountain.",
+                        ko: "분수대 근처 유모차에 아이 한 명이 앉아 있다."
+                    },
+                    {
+                        en: "Water jets spray inside a circular basin in a mall.",
+                        ko: "쇼핑몰 안 원형 수조 안에서 물줄기가 솟아오르고 있다."
+                    }
+                ]
+            },
+            {
+                id: 14,
+                image: "toeic_p1_images/indoors_14.jpg",
+                choices: {
+                    A: "A visitor is standing in front of framed paintings on a wall.",
+                    B: "A curator is hanging a picture frame with a hammer.",
+                    C: "People are sitting on benches in the middle of a gallery.",
+                    D: "A painter is working on a canvas on an easel."
+                },
+                choicesKo: {
+                    A: "방문객 한 사람이 벽에 걸린 액자 그림들 앞에 서 있다.",
+                    B: "큐레이터가 망치로 그림 액자를 걸고 있다.",
+                    C: "사람들이 전시관 한가운데 벤치에 앉아 있다.",
+                    D: "화가 한 명이 이젤 위 캔버스에서 작업하고 있다."
+                },
+                answer: "A",
+                explanation: "어두운 초록빛 벽면에 여러 점의 액자 그림이 걸려 있고 코트를 입은 방문객 한 사람이 그림을 바라보며 서 있으므로 (A)가 정답입니다[cite: 45].",
+                possibleAnswers: [
+                    {
+                        en: "A visitor is standing in front of framed paintings on a wall.",
+                        ko: "방문객 한 사람이 벽에 걸린 액자 그림들 앞에 서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Several framed artworks hang on a dark green wall.",
+                        ko: "여러 점의 액자 작품들이 어두운 초록색 벽에 걸려 있다."
+                    },
+                    {
+                        en: "A patterned rug covers the floor in front of the display.",
+                        ko: "무늬가 있는 러그가 전시 벽면 앞 바닥을 덮고 있다."
+                    }
+                ]
+            }
+        ];
+
+        let currentIndex = 0;
+        let attempts = 0;
+        let isSolvedOrEnded = false;
+        let isTextVisible = false;
+        let isPlayingSequence = false;
+        let audioToken = 0;
+        let voicePool = [];
+
+        const FALLBACK_VOICES = [
+            { lang: "en-US", pitch: 1.14, rate: 0.96, voice: null },
+            { lang: "en-US", pitch: 0.85, rate: 0.97, voice: null },
+            { lang: "en-GB", pitch: 1.10, rate: 0.95, voice: null },
+            { lang: "en-GB", pitch: 0.86, rate: 0.95, voice: null }
+        ];
+
+        function applyOrientationClass(imgEl) {
+            const wrapper = document.getElementById("photo-wrapper");
+            if (!imgEl || !wrapper) return;
+            const isPortrait = imgEl.naturalHeight > imgEl.naturalWidth;
+            wrapper.classList.toggle("is-portrait", isPortrait);
+            wrapper.classList.toggle("is-landscape", !isPortrait);
+        }
+
+        function buildVoicePool() {
+            if (!("speechSynthesis" in window)) {
+                voicePool = FALLBACK_VOICES;
+                return;
+            }
+            const allVoices = window.speechSynthesis.getVoices() || [];
+            const enVoices = allVoices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("en"));
+            const usVoices = enVoices.filter((v) => v.lang.toLowerCase().includes("us"));
+            const gbVoices = enVoices.filter((v) => v.lang.toLowerCase().includes("gb") || v.lang.toLowerCase().includes("uk"));
+
+            const usF = usVoices[0] || enVoices[0] || null;
+            const usM = usVoices[1] || usVoices[0] || enVoices[1] || usF;
+            const gbF = gbVoices[0] || usF;
+            const gbM = gbVoices[1] || gbVoices[0] || usM;
+
+            voicePool = [
+                { lang: usF ? usF.lang : "en-US", pitch: 1.15, rate: 0.96, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.84, rate: 0.97, voice: usM },
+                { lang: gbF ? gbF.lang : "en-GB", pitch: 1.12, rate: 0.95, voice: gbF },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.08, rate: 0.95, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.90, rate: 0.96, voice: usM },
+                { lang: gbM ? gbM.lang : "en-GB", pitch: 0.85, rate: 0.95, voice: gbM },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.18, rate: 0.97, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.82, rate: 0.95, voice: usM },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.10, rate: 0.96, voice: usF },
+                { lang: gbF ? gbF.lang : "en-GB", pitch: 1.06, rate: 0.95, voice: gbF }
+            ];
+        }
+
+        function getVoiceForIndex(idx) {
+            return voicePool[idx % voicePool.length] || FALLBACK_VOICES[0];
+        }
+
+        function stopAudio() {
+            audioToken++;
+            isPlayingSequence = false;
+            const playBtn = document.getElementById("play-question-btn");
+            playBtn.classList.remove("playing");
+            playBtn.textContent = "▶ 문제 재생";
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+        }
+
+        function speakText(text, profile) {
+            return new Promise((resolve) => {
+                if (!("speechSynthesis" in window)) {
+                    resolve();
+                    return;
+                }
+                const utter = new SpeechSynthesisUtterance(text);
+                utter.lang = profile.lang || "en-US";
+                utter.pitch = profile.pitch || 1.0;
+                utter.rate = profile.rate || 0.96;
+                if (profile.voice) {
+                    utter.voice = profile.voice;
+                }
+                utter.onend = () => resolve();
+                utter.onerror = () => resolve();
+                window.speechSynthesis.speak(utter);
+            });
+        }
+
+        function sleep(ms) {
+            return new Promise((resolve) => setTimeout(resolve, ms));
+        }
+
+        async function speakChoice(letter, sentence, token) {
+            const voice = getVoiceForIndex(currentIndex + letter.charCodeAt(0));
+            await speakText(`(${letter})`, voice);
+            if (token !== undefined && token !== audioToken) return;
+            await sleep(320);
+            if (token !== undefined && token !== audioToken) return;
+            await speakText(sentence, voice);
+        }
+
+        async function playAllChoices() {
+            if (isPlayingSequence) {
+                stopAudio();
+                return;
+            }
+            stopAudio();
+            isPlayingSequence = true;
+            const myToken = audioToken;
+            const playBtn = document.getElementById("play-question-btn");
+            playBtn.classList.add("playing");
+            playBtn.textContent = "■ 재생 중지";
+
+            const q = PART1_QUESTIONS[currentIndex];
+            const letters = ["A", "B", "C", "D"];
+
+            for (let i = 0; i < letters.length; i++) {
+                if (myToken !== audioToken) return;
+                const l = letters[i];
+                await speakChoice(l, q.choices[l], myToken);
+                if (myToken !== audioToken) return;
+                if (i < letters.length - 1) {
+                    await sleep(450);
+                }
+            }
+
+            if (myToken === audioToken) {
+                isPlayingSequence = false;
+                playBtn.classList.remove("playing");
+                playBtn.textContent = "▶ 문제 재생";
+            }
+        }
+
+        function applyChoiceVisibility() {
+            document.querySelectorAll(".choice-sentence").forEach((el) => {
+                if (isTextVisible) {
+                    el.classList.remove("blurred-text");
+                    el.classList.add("revealed-text");
+                } else {
+                    el.classList.remove("revealed-text");
+                    el.classList.add("blurred-text");
+                }
+            });
+        }
+
+        function showExplanationPanel(q, headlineText, isCorrectBox) {
+            const feedbackBox = document.getElementById("feedback-box");
+            const headlineEl = document.getElementById("feedback-headline");
+            const detailEl = document.getElementById("explanation-detail");
+            const possibleWrap = document.getElementById("possible-trigger-wrap");
+
+            feedbackBox.className = `feedback-box show ${isCorrectBox ? "correct" : "wrong"}`;
+            headlineEl.textContent = headlineText;
+            detailEl.innerHTML = `
+                <p><strong>정답:</strong> (${q.answer}) ${q.choices[q.answer]} — ${q.choicesKo[q.answer]}</p>
+                <p><strong>해설:</strong> ${q.explanation}</p>
+            `;
+            possibleWrap.classList.add("show");
+        }
+
+        function renderPossibleAnswers(q) {
+            const panel = document.getElementById("photo-extra-panel");
+            const list = document.getElementById("extra-sentence-list");
+            list.innerHTML = "";
+
+            q.possibleAnswers.forEach((item, idx) => {
+                const row = document.createElement("div");
+                row.className = "extra-sentence-row";
+
+                const spkBtn = document.createElement("button");
+                spkBtn.type = "button";
+                spkBtn.className = "speaker-btn";
+                spkBtn.textContent = "🔊";
+                spkBtn.title = `가능한 묘사 ${idx + 1} 듣기`;
+                spkBtn.addEventListener("click", async () => {
+                    stopAudio();
+                    await speakText(item.en, getVoiceForIndex(idx + 2));
+                });
+
+                const textWrap = document.createElement("div");
+                textWrap.innerHTML = `
+                    <span class="extra-sentence-text">${item.en}</span>
+                    <span class="extra-sentence-sub">${item.ko}</span>
+                `;
+
+                row.appendChild(spkBtn);
+                row.appendChild(textWrap);
+                list.appendChild(row);
+            });
+
+            panel.classList.add("show");
+            panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        function handleChoiceSelect(letter, btnEl) {
+            if (isPlayingSequence) {
+                stopAudio();
+            }
+            if (isSolvedOrEnded) return;
+
+            const q = PART1_QUESTIONS[currentIndex];
+            attempts += 1;
+            document.getElementById("status-note").textContent = `시도 횟수: ${attempts} / 2`;
+
+            const feedbackBox = document.getElementById("feedback-box");
+            const headlineEl = document.getElementById("feedback-headline");
+            const detailEl = document.getElementById("explanation-detail");
+
+            if (letter === q.answer) {
+                isSolvedOrEnded = true;
+                isTextVisible = true;
+                applyChoiceVisibility();
+                btnEl.classList.remove("wrong");
+                btnEl.classList.add("correct");
+                showExplanationPanel(q, "짝짝짝짝~ 정답입니다~!", true);
+            } else {
+                btnEl.classList.add("wrong");
+                if (attempts >= 2) {
+                    isSolvedOrEnded = true;
+                    isTextVisible = true;
+                    applyChoiceVisibility();
+
+                    const correctBtn = document.querySelector(`.choice-btn[data-letter="${q.answer}"]`);
+                    if (correctBtn) {
+                        correctBtn.classList.add("correct");
+                    }
+                    showExplanationPanel(q, "Oops! 2차 시도까지 오답입니다. 정답과 해설을 확인하세요.", false);
+                } else {
+                    feedbackBox.className = "feedback-box show wrong";
+                    headlineEl.textContent = "Oops! 다시 도전하세요~";
+                    detailEl.innerHTML = "<p>사진 속 실내 공간과 사물들의 배치를 다시 확인해 보세요. (1회 추가 기회)</p>";
+                }
+            }
+        }
+
+        function renderQuestion() {
+            stopAudio();
+            const q = PART1_QUESTIONS[currentIndex];
+            attempts = 0;
+            isSolvedOrEnded = false;
+            isTextVisible = false;
+
+            document.getElementById("progress-text").textContent = `문제 ${currentIndex + 1} / ${PART1_QUESTIONS.length}`;
+            document.getElementById("status-note").textContent = "시도 횟수: 0 / 2";
+
+            const photoEl = document.getElementById("question-photo");
+            photoEl.onload = () => applyOrientationClass(photoEl);
+            photoEl.src = q.image;
+            photoEl.alt = `실내 사진 문제 ${currentIndex + 1}`;
+            if (photoEl.complete && photoEl.naturalWidth > 0) {
+                applyOrientationClass(photoEl);
+            }
+
+            document.getElementById("photo-extra-panel").className = "photo-extra-panel";
+            document.getElementById("extra-sentence-list").innerHTML = "";
+            document.getElementById("feedback-box").className = "feedback-box";
+            document.getElementById("possible-trigger-wrap").className = "possible-trigger-wrap";
+
+            const choicesList = document.getElementById("choices-list");
+            choicesList.innerHTML = "";
+
+            ["A", "B", "C", "D"].forEach((letter) => {
+                const row = document.createElement("div");
+                row.className = "choice-row";
+
+                const spkBtn = document.createElement("button");
+                spkBtn.type = "button";
+                spkBtn.className = "speaker-btn";
+                spkBtn.textContent = "🔊";
+                spkBtn.title = `보기 (${letter}) 듣기`;
+                spkBtn.addEventListener("click", async (e) => {
+                    e.stopPropagation();
+                    stopAudio();
+                    await speakChoice(letter, q.choices[letter]);
+                });
+
+                const choiceBtn = document.createElement("button");
+                choiceBtn.type = "button";
+                choiceBtn.className = "choice-btn";
+                choiceBtn.dataset.letter = letter;
+                choiceBtn.innerHTML = `
+                    <span>(${letter})</span>
+                    <span class="choice-sentence blurred-text">${q.choices[letter]}</span>
+                `;
+                choiceBtn.addEventListener("click", () => handleChoiceSelect(letter, choiceBtn));
+
+                row.appendChild(spkBtn);
+                row.appendChild(choiceBtn);
+                choicesList.appendChild(row);
+            });
+        }
+
+        document.getElementById("play-question-btn").addEventListener("click", playAllChoices);
+
+        document.getElementById("toggle-visibility-btn").addEventListener("click", () => {
+            isTextVisible = !isTextVisible;
+            applyChoiceVisibility();
+        });
+
+        document.getElementById("possible-answers-btn").addEventListener("click", () => {
+            renderPossibleAnswers(PART1_QUESTIONS[currentIndex]);
+        });
+
+        document.getElementById("next-btn").addEventListener("click", () => {
+            if (currentIndex < PART1_QUESTIONS.length - 1) {
+                currentIndex += 1;
+                renderQuestion();
+            } else {
+                alert("실내 사진 14문항을 모두 풀었습니다! 첫 문제부터 다시 연습합니다.");
+                currentIndex = 0;
+                renderQuestion();
+            }
+        });
+
+        buildVoicePool();
+        if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
+            window.speechSynthesis.addEventListener("voiceschanged", buildVoicePool);
+        }
+
+        renderQuestion();
+    </script>
+</body>
+</html>

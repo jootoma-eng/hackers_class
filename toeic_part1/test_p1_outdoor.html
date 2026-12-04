@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>실외 사진 - 토익 Part 1 마스터 - English Easy~</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #1e293b;
+            line-height: 1.6;
+            letter-spacing: -0.018em;
+        }
+
+        /* 상단 네비게이션 */
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 14px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-container {
+            max-width: 780px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: #475569;
+            font-weight: 600;
+            font-size: 0.88rem;
+            padding: 7px 12px;
+            border-radius: 8px;
+            background-color: #f1f5f9;
+            transition: background-color 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+
+        .nav-link:hover {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+
+        .brand-logo {
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: #2563eb;
+            letter-spacing: -0.025em;
+            white-space: nowrap;
+        }
+
+        /* 메인 컨테이너 */
+        main {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 28px 20px 80px;
+        }
+
+        /* 히어로 & 프로필 */
+        .hero-section {
+            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+            color: #ffffff;
+            border-radius: 20px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
+            margin-bottom: 24px;
+        }
+
+        .catchphrase {
+            font-size: 1.42rem;
+            font-weight: 800;
+            line-height: 1.42;
+            letter-spacing: -0.025em;
+            margin-bottom: 22px;
+            word-break: keep-all;
+        }
+
+        .catchphrase span {
+            color: #fde047;
+        }
+
+        .profile-box {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.14);
+            padding: 14px 26px;
+            border-radius: 16px;
+            backdrop-filter: blur(4px);
+        }
+
+        .profile-img {
+            width: 82px;
+            height: 82px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top center;
+            border: 3px solid #ffffff;
+            background-color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+
+        .instructor-name {
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        /* 문제 카드 */
+        .panel-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 24px;
+            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+            margin-bottom: 20px;
+        }
+
+        .top-meta-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .category-pill {
+            background-color: #eff6ff;
+            color: #2563eb;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 6px 12px;
+            border-radius: 999px;
+        }
+
+        .progress-text {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #475569;
+        }
+
+        .directions-box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-left: 4px solid #2563eb;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 18px;
+            word-break: keep-all;
+        }
+
+        /* 가로/세로 구분 사진 영역 */
+        .photo-wrapper {
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+            background-color: #eef2f6;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .photo-wrapper img {
+            display: block;
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        .photo-wrapper.is-landscape img {
+            width: 100%;
+            height: auto;
+            max-height: 440px;
+        }
+
+        .photo-wrapper.is-portrait img {
+            width: auto;
+            height: auto;
+            max-width: 100%;
+            max-height: 520px;
+        }
+
+        /* 사진 바로 아래 추가되는 possible answers 영역 */
+        .photo-extra-panel {
+            display: none;
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 14px;
+            padding: 16px 18px;
+            margin-bottom: 16px;
+        }
+
+        .photo-extra-panel.show {
+            display: block;
+        }
+
+        .photo-extra-title {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: #1e40af;
+            margin-bottom: 12px;
+        }
+
+        .extra-sentence-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .extra-sentence-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #ffffff;
+            border: 1px solid #dbeafe;
+            border-radius: 10px;
+            padding: 10px 12px;
+        }
+
+        .extra-sentence-text {
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .extra-sentence-sub {
+            display: block;
+            font-size: 0.86rem;
+            font-weight: 500;
+            color: #64748b;
+            margin-top: 2px;
+        }
+
+        /* 사진 밑 컨트롤 버튼 */
+        .media-controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 18px;
+        }
+
+        .btn {
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            padding: 10px 16px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .btn-play {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .btn-play:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-play.playing {
+            background-color: #dc2626;
+        }
+
+        .btn-toggle {
+            background-color: #e2e8f0;
+            color: #1e293b;
+        }
+
+        .btn-toggle:hover {
+            background-color: #cbd5e1;
+        }
+
+        .btn-possible {
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            border: 1px solid #93c5fd;
+        }
+
+        .btn-possible:hover {
+            background-color: #dbeafe;
+        }
+
+        .btn-next {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+
+        .btn-next:hover {
+            background-color: #1e293b;
+        }
+
+        /* 보기 리스트 */
+        .choices-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .choice-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .speaker-btn {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            width: 38px;
+            height: 38px;
+            font-size: 1rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            flex-shrink: 0;
+            transition: background-color 0.18s ease, border-color 0.18s ease;
+        }
+
+        .speaker-btn:hover {
+            background-color: #e2e8f0;
+            border-color: #94a3b8;
+        }
+
+        .choice-btn {
+            flex: 1;
+            text-align: left;
+            background-color: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 14px 16px;
+            font-size: 1.03rem;
+            font-weight: 600;
+            color: #1e293b;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .choice-btn:hover:not(:disabled) {
+            border-color: #2563eb;
+            background-color: #f8fafc;
+        }
+
+        .choice-btn.correct {
+            border-color: #16a34a;
+            background-color: #f0fdf4;
+            color: #14532d;
+        }
+
+        .choice-btn.wrong {
+            border-color: #dc2626;
+            background-color: #fef2f2;
+            color: #7f1d1d;
+        }
+
+        .blurred-text {
+            filter: blur(7px);
+            opacity: 0.45;
+            user-select: none;
+            transition: filter 0.25s ease, opacity 0.25s ease;
+        }
+
+        .revealed-text {
+            filter: none;
+            opacity: 1;
+            user-select: text;
+        }
+
+        /* 피드백 및 해설 */
+        .feedback-box {
+            border-radius: 14px;
+            padding: 18px 20px;
+            margin-top: 10px;
+            display: none;
+        }
+
+        .feedback-box.show {
+            display: block;
+        }
+
+        .feedback-box.correct {
+            background-color: #f0fdf4;
+            border: 1px solid #86efac;
+        }
+
+        .feedback-box.wrong {
+            background-color: #fef2f2;
+            border: 1px solid #fca5a5;
+        }
+
+        .feedback-headline {
+            font-size: 1.08rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .feedback-box.correct .feedback-headline {
+            color: #15803d;
+        }
+
+        .feedback-box.wrong .feedback-headline {
+            color: #b91c1c;
+        }
+
+        .explanation-detail {
+            font-size: 0.95rem;
+            color: #1e293b;
+            line-height: 1.65;
+        }
+
+        .explanation-detail p {
+            margin-bottom: 8px;
+        }
+
+        .explanation-detail p:last-child {
+            margin-bottom: 0;
+        }
+
+        .possible-trigger-wrap {
+            margin-top: 12px;
+            display: none;
+        }
+
+        .possible-trigger-wrap.show {
+            display: block;
+        }
+
+        .bottom-actions {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .status-note {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #64748b;
+        }
+
+        @media (max-width: 600px) {
+            .catchphrase {
+                font-size: 1.2rem;
+            }
+            .choice-btn {
+                font-size: 0.96rem;
+                padding: 12px 14px;
+            }
+            .photo-wrapper.is-portrait img {
+                max-height: 440px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="nav-left">
+                <a href="index.html" class="nav-link">메인으로</a>
+                <a href="toeic_part1/toeic_part1.html" class="nav-link">테스트 목록으로</a>
+            </div>
+            <div class="brand-logo">English Easy~</div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1 class="catchphrase">
+                Picture Describing!<br>
+                <span>토익 팟1은 물론 토익 스피킹까지 완벽 대비~!</span>
+            </h1>
+            <div class="profile-box">
+                <img src="remove_background_2.png" alt="영어 Master 주대명 프로필 사진" class="profile-img" onerror="this.src='https://via.placeholder.com/150/e2e8f0/475569?text=Photo'">
+                <div class="instructor-name">영어 Master 주대명</div>
+            </div>
+        </section>
+
+        <section class="panel-card">
+            <div class="top-meta-bar">
+                <span class="category-pill">실외 사진 · 실전 연습</span>
+                <span class="progress-text" id="progress-text">문제 1 / 20</span>
+            </div>
+
+            <div class="directions-box">
+                Directions: 문장을 듣고 주어진 사진에 대한 적절한 묘사를 고르세요.
+            </div>
+
+            <div class="photo-wrapper is-landscape" id="photo-wrapper">
+                <img id="question-photo" src="toeic_p1_images/outdoors_1.jpg" alt="실외 사진 문제 이미지">
+            </div>
+
+            <!-- 사진 바로 아래 노출되는 possible answers 영역 -->
+            <div class="photo-extra-panel" id="photo-extra-panel">
+                <div class="photo-extra-title">Possible Answers · 정답 및 추가 묘사 표현</div>
+                <div class="extra-sentence-list" id="extra-sentence-list"></div>
+            </div>
+
+            <div class="media-controls">
+                <button type="button" class="btn btn-play" id="play-question-btn">▶ 문제 재생</button>
+                <button type="button" class="btn btn-toggle" id="toggle-visibility-btn">보이기/감추기</button>
+            </div>
+
+            <div class="choices-list" id="choices-list"></div>
+
+            <div class="feedback-box" id="feedback-box">
+                <div class="feedback-headline" id="feedback-headline"></div>
+                <div class="explanation-detail" id="explanation-detail"></div>
+                <div class="possible-trigger-wrap" id="possible-trigger-wrap">
+                    <button type="button" class="btn btn-possible" id="possible-answers-btn">possible answers</button>
+                </div>
+            </div>
+
+            <div class="bottom-actions">
+                <span class="status-note" id="status-note">시도 횟수: 0 / 2</span>
+                <button type="button" class="btn btn-next" id="next-btn">다음 문제 →</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const PART1_QUESTIONS = [
+            {
+                id: 1,
+                image: "toeic_p1_images/outdoors_1.jpg",
+                choices: {
+                    A: "A waiter is serving drinks to guests in a garden.",
+                    B: "Workers are pruning branches on a large shade tree.",
+                    C: "Outdoor tables and chairs are set up on a lawn.",
+                    D: "A brick wall surrounds a paved courtyard."
+                },
+                choicesKo: {
+                    A: "웨이터가 정원에서 손님들에게 음료를 서빙하고 있다.",
+                    B: "작업자들이 큰 그늘나무의 가지를 다듬고 있다.",
+                    C: "잔디밭 위에 야외 테이블과 의자들이 차려져 있다.",
+                    D: "벽돌담이 포장된 안뜰을 둘러싸고 있다."
+                },
+                answer: "C",
+                explanation: "푸른 잔디밭 위에 흰 천이 덮인 테이블과 초록색 의자들이 놓여 있고 파라솔과 야외 난방기, 건물과 나무가 보이므로 (C)가 정답입니다. (A)는 손님이나 웨이터가 보이지 않으므로 오답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Outdoor tables and chairs are set up on a lawn.",
+                        ko: "잔디밭 위에 야외 테이블과 의자들이 차려져 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A dark umbrella shades a table on the grass.",
+                        ko: "어두운 색 파라솔이 잔디 위 테이블에 그늘을 만들고 있다."
+                    },
+                    {
+                        en: "An outdoor heater stands near the dining area on the lawn.",
+                        ko: "잔디밭 식사 공간 근처에 야외 난방기가 서 있다."
+                    }
+                ]
+            },
+            {
+                id: 2,
+                image: "toeic_p1_images/outdoors_2.jpg",
+                choices: {
+                    A: "Passengers are boarding a train from a ticket booth.",
+                    B: "A train is stopped alongside a station platform.",
+                    C: "A worker is sweeping debris off the train tracks.",
+                    D: "Bicycles are parked in a rack beside the station."
+                },
+                choicesKo: {
+                    A: "승객들이 매표소에서 기차에 탑승하고 있다.",
+                    B: "기차 한 대가 승강장 옆에 멈춰 서 있다.",
+                    C: "한 작업자가 선로 위의 잔해를 쓸고 있다.",
+                    D: "역 옆 거치대에 자전거들이 세워져 있다."
+                },
+                answer: "B",
+                explanation: "지붕이 있는 역 승강장 옆 선로에 빨간 기관차와 객차로 이루어진 열차가 멈춰 서 있고 승강장에 몇몇 사람이 보이므로 (B)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A train is stopped alongside a station platform.",
+                        ko: "기차 한 대가 승강장 옆에 멈춰 서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A large clock hangs above the platform area.",
+                        ko: "승강장 구역 위쪽에 큰 시계가 걸려 있다."
+                    },
+                    {
+                        en: "A few people are walking along the station platform.",
+                        ko: "몇몇 사람이 역 승강장을 따라 걷고 있다."
+                    }
+                ]
+            },
+            {
+                id: 3,
+                image: "toeic_p1_images/outdoors_3.jpg",
+                choices: {
+                    A: "Two women are sitting on a park bench talking.",
+                    B: "Cars are parked diagonally across a paved walkway.",
+                    C: "A gardener is mowing the grass beside a path.",
+                    D: "People are jogging along a tree-lined trail."
+                },
+                choicesKo: {
+                    A: "두 여성이 공원 벤치에 앉아 이야기하고 있다.",
+                    B: "차들이 포장된 산책로를 가로질러 비스듬히 주차되어 있다.",
+                    C: "정원사가 길 옆 잔디를 깎고 있다.",
+                    D: "사람들이 나무가 늘어선 길을 따라 조깅하고 있다."
+                },
+                answer: "A",
+                explanation: "잔디밭 가장자리 나무 벤치에 두 여성이 나란히 앉아 서로 마주 보며 대화하고 있으므로 (A)가 정답입니다. (B)는 뒤쪽 도로에 차들이 주차된 모습을 변형한 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Two women are sitting on a park bench talking.",
+                        ko: "두 여성이 공원 벤치에 앉아 이야기하고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Wooden benches are lined up next to a grassy area.",
+                        ko: "잔디 구역 옆에 나무 벤치들이 늘어서 있다."
+                    },
+                    {
+                        en: "Cars are parked along a road in the background.",
+                        ko: "배경의 도로를 따라 차들이 주차되어 있다."
+                    }
+                ]
+            },
+            {
+                id: 4,
+                image: "toeic_p1_images/outdoors_4.jpg",
+                choices: {
+                    A: "A street sweeper is emptying a trash bin into a truck.",
+                    B: "Workers are painting a metal sign near a hedge.",
+                    C: "A bicycle is locked to a post beside a sidewalk.",
+                    D: "Fliers are posted on a pillar next to a trash bin."
+                },
+                choicesKo: {
+                    A: "거리 청소원이 쓰레기통을 비워 트럭에 넣고 있다.",
+                    B: "작업자들이 울타리 근처 금속 표지판을 칠하고 있다.",
+                    C: "자전거 한 대가 인도 옆 기둥에 묶여 있다.",
+                    D: "쓰레기통 옆 기둥에 전단지들이 붙어 있다."
+                },
+                answer: "D",
+                explanation: "보도 위 회색 쓰레기통 옆 원형 기둥에 수많은 전단지와 공고문이 붙어 있고 표지판과 관목이 보이므로 (D)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Fliers are posted on a pillar next to a trash bin.",
+                        ko: "쓰레기통 옆 기둥에 전단지들이 붙어 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A wheeled trash bin sits on the paved sidewalk.",
+                        ko: "바퀴 달린 쓰레기통 하나가 포장된 인도 위에 놓여 있다."
+                    },
+                    {
+                        en: "Scattered papers lie on the ground near the pillar.",
+                        ko: "기둥 근처 바닥에 흩어진 종이들이 놓여 있다."
+                    }
+                ]
+            },
+            {
+                id: 5,
+                image: "toeic_p1_images/outdoors_5.jpg",
+                choices: {
+                    A: "A vendor is selling snacks from a pushcart in a park.",
+                    B: "People are gathered around a picnic table on the grass.",
+                    C: "Children are swinging from a tree branch in a yard.",
+                    D: "A couple is folding a tablecloth on a wooden bench."
+                },
+                choicesKo: {
+                    A: "상인이 공원에서 손수레로 간식을 팔고 있다.",
+                    B: "사람들이 잔디밭 위 피크닉 테이블 주변에 모여 있다.",
+                    C: "아이들이 마당에서 나뭇가지에 매달려 그네를 타고 있다.",
+                    D: "한 커플이 나무 벤치 위에서 식탁보를 개고 있다."
+                },
+                answer: "B",
+                explanation: "잔디밭 위 흰 보가 깔린 피크닉 테이블 주변에 성인과 아이들이 모여 음식을 준비하거나 함께 있고 주변에 유모차·가방·그릴 등이 보이므로 (B)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "People are gathered around a picnic table on the grass.",
+                        ko: "사람들이 잔디밭 위 피크닉 테이블 주변에 모여 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A stroller and bags sit near a picnic table in a park.",
+                        ko: "공원 피크닉 테이블 근처에 유모차와 가방들이 놓여 있다."
+                    },
+                    {
+                        en: "Food items and a portable grill are set on a table.",
+                        ko: "음식물들과 휴대용 그릴이 테이블 위에 놓여 있다."
+                    }
+                ]
+            },
+            {
+                id: 6,
+                image: "toeic_p1_images/outdoors_6.jpg",
+                choices: {
+                    A: "Swimmers are diving off a platform into a pool.",
+                    B: "A lifeguard is wiping down handrails near the water.",
+                    C: "Umbrellas are open over tables on a rooftop deck.",
+                    D: "Lounge chairs are lined up beside a swimming pool."
+                },
+                choicesKo: {
+                    A: "수영하는 사람들이 다이빙대에서 수영장으로 뛰어들고 있다.",
+                    B: "안전요원이 물 근처 난간을 닦고 있다.",
+                    C: "옥상 데크 테이블들 위에 파라솔이 펼쳐져 있다.",
+                    D: "수영장 옆에 선베드(라운지 의자)들이 늘어서 있다."
+                },
+                answer: "D",
+                explanation: "물속으로 내려가는 금속 사다리가 있는 수영장 옆 데크에 흰 쿠션이 달린 선베드 여러 개가 나란히 놓여 있으므로 (D)가 정답입니다. (A)는 수영하는 사람이 없는 상태이므로 오답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Lounge chairs are lined up beside a swimming pool.",
+                        ko: "수영장 옆에 선베드(라운지 의자)들이 늘어서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Metal handrails extend into the clear pool water.",
+                        ko: "금속 난간이 맑은 수영장 물속으로 뻗어 있다."
+                    },
+                    {
+                        en: "A wooden structure stands behind a row of lounge chairs.",
+                        ko: "선베드 열 뒤쪽에 목조 구조물이 서 있다."
+                    }
+                ]
+            },
+            {
+                id: 7,
+                image: "toeic_p1_images/outdoors_7.jpg",
+                choices: {
+                    A: "Two people are riding bicycles down a paved highway.",
+                    B: "A cyclist is fixing a flat tire on a bridge.",
+                    C: "Two people are standing near bicycles on a gravel path.",
+                    D: "Bicycles are chained to a fence along a trail."
+                },
+                choicesKo: {
+                    A: "두 사람이 포장된 고속도로를 따라 자전거를 타고 내려가고 있다.",
+                    B: "자전거 타는 사람이 다리 위에서 펑크 난 타이어를 고치고 있다.",
+                    C: "두 사람이 자갈길 위 자전거들 근처에 서 있다.",
+                    D: "산책로를 따라 난 울타리에 자전거들이 자물쇠로 묶여 있다."
+                },
+                answer: "C",
+                explanation: "자갈이 깔린 길 위에서 두 사람이 각자 자전거를 잡거나 곁에 둔 채 서 있으므로 (C)가 정답입니다. (A)는 자전거를 타고 달리는 모습이 아니므로 오답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Two people are standing near bicycles on a gravel path.",
+                        ko: "두 사람이 자갈길 위 자전거들 근처에 서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A gravel path winds past grassy areas and trees.",
+                        ko: "자갈길이 잔디 구역과 나무들을 지나 이어져 있다."
+                    },
+                    {
+                        en: "A man in a hoodie is holding a bicycle along a path.",
+                        ko: "후드티를 입은 남자가 길가에서 자전거를 잡고 있다."
+                    }
+                ]
+            },
+            {
+                id: 8,
+                image: "toeic_p1_images/outdoors_8.jpg",
+                choices: {
+                    A: "Workers in hard hats are near a building under construction.",
+                    B: "A crane is lifting steel beams onto a roof.",
+                    C: "Pedestrians are crossing a busy intersection in front of a store.",
+                    D: "A worker is climbing a ladder up a brick wall."
+                },
+                choicesKo: {
+                    A: "안전모를 쓴 작업자들이 공사 중인 건물 근처에 있다.",
+                    B: "크레인이 지붕 위로 철골 보를 들어 올리고 있다.",
+                    C: "보행자들이 매장 앞 분주한 교차로를 건너고 있다.",
+                    D: "작업자 한 명이 사다리를 타고 벽돌벽을 올라가고 있다."
+                },
+                answer: "A",
+                explanation: "비계(scaffolding)와 펜스, 공사 안내 표지판이 설치된 건물 근처에서 안전모를 착용한 작업자들이 이동하거나 서 있으므로 (A)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Workers in hard hats are near a building under construction.",
+                        ko: "안전모를 쓴 작업자들이 공사 중인 건물 근처에 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Metal scaffolding covers the side of a tall building.",
+                        ko: "금속 비계가 높은 건물 측면을 덮고 있다."
+                    },
+                    {
+                        en: "A portable toilet and a truck are parked along the alley.",
+                        ko: "이동식 화장실과 트럭 한 대가 골목을 따라 세워져 있다."
+                    }
+                ]
+            },
+            {
+                id: 9,
+                image: "toeic_p1_images/outdoors_9.jpg",
+                choices: {
+                    A: "A technician is repairing a row of vending machines.",
+                    B: "Shoppers are lining up outside a closed storefront.",
+                    C: "A woman is using a pay phone next to a row of booths.",
+                    D: "A cyclist is parking a bike beside a bus shelter."
+                },
+                choicesKo: {
+                    A: "기술자가 자동판매기 여러 대를 수리하고 있다.",
+                    B: "쇼핑객들이 닫힌 매장 앞에서 줄을 서고 있다.",
+                    C: "한 여성이 공중전화 부스들 옆에서 공중전화를 이용하고 있다.",
+                    D: "자전거 타는 사람이 버스 정류장 옆에 자전거를 세우고 있다."
+                },
+                answer: "C",
+                explanation: "상가 건물 앞 공중전화기들이 늘어선 곳에서 한 여성이 전화기를 들고 통화하고 있으므로 (C)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A woman is using a pay phone next to a row of booths.",
+                        ko: "한 여성이 공중전화 부스들 옆에서 공중전화를 이용하고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Pay phones stand in a row outside a commercial building.",
+                        ko: "상업 건물 밖 길가에 공중전화기들이 한 줄로 서 있다."
+                    },
+                    {
+                        en: "Green bushes grow behind the row of pay phones.",
+                        ko: "공중전화기 열 뒤쪽으로 초록 관목들이 자라고 있다."
+                    }
+                ]
+            },
+            {
+                id: 10,
+                image: "toeic_p1_images/outdoors_10.png",
+                choices: {
+                    A: "A bus driver is sweeping steps inside a transit bus.",
+                    B: "Passengers are waiting beside a bus at a stop.",
+                    C: "Bicycles are loaded onto the front rack of a bus.",
+                    D: "Cars are stopped in a single lane behind a bus."
+                },
+                choicesKo: {
+                    A: "버스 기사가 통근 버스 안 계단을 쓸고 있다.",
+                    B: "승객들이 정류장에서 버스 옆에 기다리고 있다.",
+                    C: "자전거들이 버스 앞쪽 거치대에 실려 있다.",
+                    D: "차들이 버스 뒤 한 차선에 멈춰 서 있다."
+                },
+                answer: "B",
+                explanation: "정류장 벤치 근처에서 승객들이 버스를 향해 서 있거나 탑승을 기다리고 있으므로 (B)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Passengers are waiting beside a bus at a stop.",
+                        ko: "승객들이 정류장에서 버스 옆에 기다리고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A public bus with a route sign is stopped at a boarding area.",
+                        ko: "노선 표시가 있는 시내버스가 승차 구역에 멈춰 서 있다."
+                    },
+                    {
+                        en: "A metal bench sits in front of the waiting passengers.",
+                        ko: "기다리는 승객들 앞에 금속 벤치가 놓여 있다."
+                    }
+                ]
+            },
+            {
+                id: 11,
+                image: "toeic_p1_images/outdoors_11.png",
+                choices: {
+                    A: "Athletes are playing basketball on an outdoor court.",
+                    B: "A gardener is trimming bushes along a grassy slope.",
+                    C: "Cars are parked in a row along a city sidewalk.",
+                    D: "A film crew is operating camera and boom equipment outdoors."
+                },
+                choicesKo: {
+                    A: "선수들이 야외 코트에서 농구를 하고 있다.",
+                    B: "정원사가 잔디 경사면을 따라 관목을 다듬고 있다.",
+                    C: "차들이 도시 보도 따라 한 줄로 주차되어 있다.",
+                    D: "촬영팀이 야외에서 카메라와 붐 장비를 조작하고 있다."
+                },
+                answer: "D",
+                explanation: "야외에서 카메라 리그와 긴 붐 마이크를 든 스태프들이 촬영 작업을 하고 있으므로 (D)가 정답입니다. (A)는 오른쪽의 농구공 조형물을 활용한 함정 보기입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A film crew is operating camera and boom equipment outdoors.",
+                        ko: "촬영팀이 야외에서 카메라와 붐 장비를 조작하고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A boom microphone extends above a camera setup.",
+                        ko: "붐 마이크가 카메라 장비 위로 길게 뻗어 있다."
+                    },
+                    {
+                        en: "A grassy hill and trees rise behind the outdoor set.",
+                        ko: "야외 촬영 세트 뒤쪽으로 잔디 언덕과 나무들이 이어져 있다."
+                    }
+                ]
+            },
+            {
+                id: 12,
+                image: "toeic_p1_images/outdoors_12.jpg",
+                choices: {
+                    A: "Workers are standing near the rear of a box truck.",
+                    B: "A driver is backing a delivery van onto a sidewalk.",
+                    C: "A worker is carrying a ladder across a busy crosswalk.",
+                    D: "Boxes are being stacked inside a warehouse aisle."
+                },
+                choicesKo: {
+                    A: "작업자들이 화물 트럭 뒤쪽 근처에 서 있다.",
+                    B: "운전자가 배달 밴을 인도 위로 후진시키고 있다.",
+                    C: "한 작업자가 분주한 횡단보도를 건너 사다리를 들고 있다.",
+                    D: "창고 통로 안에서 상자들이 쌓이고 있다."
+                },
+                answer: "A",
+                explanation: "도로가에 세워진 화물 트럭 후면 적재함 문과 발판 근처에 작업자들이 서 있고 바닥에 공구도 보이므로 (A)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Workers are standing near the rear of a box truck.",
+                        ko: "작업자들이 화물 트럭 뒤쪽 근처에 서 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A box truck is parked along a city street.",
+                        ko: "화물 트럭 한 대가 도심 거리를 따라 주차되어 있다."
+                    },
+                    {
+                        en: "A metal pole stands on the sidewalk beside the truck.",
+                        ko: "트럭 옆 보도 위에 금속 기둥이 서 있다."
+                    }
+                ]
+            },
+            {
+                id: 13,
+                image: "toeic_p1_images/outdoors_13.png",
+                choices: {
+                    A: "Boats are docked along a crowded urban pier.",
+                    B: "Hikers are climbing a steep rocky trail in the foreground.",
+                    C: "Buildings overlook a body of water framed by mountains.",
+                    D: "Vehicles are driving across a long suspension bridge."
+                },
+                choicesKo: {
+                    A: "보트들이 붐비는 도심 부두를 따라 정박해 있다.",
+                    B: "등산객들이 전경의 가파른 바위길을 오르고 있다.",
+                    C: "산으로 둘러싸인 수역(호수·만)을 건물들이 내려다보고 있다.",
+                    D: "차량들이 긴 현수교를 가로질러 달리고 있다."
+                },
+                answer: "C",
+                explanation: "멀리 산맥과 호수(또는 수역)가 펼쳐진 경사면 위에 목조·석조 건물들과 정원, 선착장이 자리 잡고 있으므로 (C)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Buildings overlook a body of water framed by mountains.",
+                        ko: "산으로 둘러싸인 수역을 건물들이 내려다보고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Small boats float on calm water near a wooden dock.",
+                        ko: "작은 보트들이 목조 선착장 근처 잔잔한 물 위에 떠 있다."
+                    },
+                    {
+                        en: "Snow-capped mountains rise in the distance at dusk.",
+                        ko: "황혼 무렵 멀리 눈 덮인 산들이 솟아 있다."
+                    }
+                ]
+            },
+            {
+                id: 14,
+                image: "toeic_p1_images/outdoors_14.png",
+                choices: {
+                    A: "A traffic officer is directing cars at a busy intersection.",
+                    B: "Cyclists are riding along a street lined with storefronts.",
+                    C: "Shoppers are carrying bags out of a department store.",
+                    D: "Cars are parked along both sides of a quiet alley."
+                },
+                choicesKo: {
+                    A: "교통경찰이 분주한 교차로에서 차들을 수신호로 안내하고 있다.",
+                    B: "자전거 타는 사람들이 상점들이 늘어선 거리를 따라 달리고 있다.",
+                    C: "쇼핑객들이 백화점 밖으로 가방을 들고 나오고 있다.",
+                    D: "차들이 조용한 골목 양쪽을 따라 주차되어 있다."
+                },
+                answer: "B",
+                explanation: "상점 간판들이 늘어선 도심 도로에서 여러 명의 자전거 이용자들이 차도를 따라 달리고 있으므로 (B)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Cyclists are riding along a street lined with storefronts.",
+                        ko: "자전거 타는 사람들이 상점들이 늘어선 거리를 따라 달리고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Storefronts and trees line a sunny city street.",
+                        ko: "햇살 드는 도심 거리를 따라 상점들과 가로수가 늘어서 있다."
+                    },
+                    {
+                        en: "A sport-utility vehicle is stopped in the street.",
+                        ko: "스포츠유틸리티차량(SUV) 한 대가 도로 위에 멈춰 서 있다."
+                    }
+                ]
+            },
+            {
+                id: 15,
+                image: "toeic_p1_images/outdoors_15.png",
+                choices: {
+                    A: "People are waiting in line outside a ticket window.",
+                    B: "A gardener is planting flowers in a stone planter.",
+                    C: "A cyclist is riding past a metal handrail.",
+                    D: "A man is sitting on outdoor steps eating from a container."
+                },
+                choicesKo: {
+                    A: "사람들이 매표 창구 밖에서 줄을 서 기다리고 있다.",
+                    B: "정원사가 돌 화분에 꽃을 심고 있다.",
+                    C: "자전거 타는 사람이 금속 난간을 지나 달리고 있다.",
+                    D: "한 남자가 야외 계단에 앉아 용기에 담긴 음식을 먹고 있다."
+                },
+                answer: "D",
+                explanation: "야외 계단턱에 앉은 남자가 음식 용기를 들고 음식을 먹고 있고 뒤쪽 계단에도 사람들이 앉아 있으므로 (D)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A man is sitting on outdoor steps eating from a container.",
+                        ko: "한 남자가 야외 계단에 앉아 용기에 담긴 음식을 먹고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "People are seated along wide concrete steps outdoors.",
+                        ko: "사람들이 야외의 넓은 콘크리트 계단을 따라 앉아 있다."
+                    },
+                    {
+                        en: "A metal handrail and shrubs are behind the seated people.",
+                        ko: "앉아 있는 사람들 뒤쪽으로 금속 난간과 관목이 있다."
+                    }
+                ]
+            },
+            {
+                id: 16,
+                image: "toeic_p1_images/outdoors_16.png",
+                choices: {
+                    A: "Cars are parked in front of houses along a street.",
+                    B: "Workers are installing roof tiles on a house.",
+                    C: "Pedestrians are walking along a crowded shopping street.",
+                    D: "A delivery truck is unloading furniture in a driveway."
+                },
+                choicesKo: {
+                    A: "차들이 거리를 따라 주택들 앞에 주차되어 있다.",
+                    B: "작업자들이 주택 지붕에 기와(지붕재)를 설치하고 있다.",
+                    C: "보행자들이 붐비는 쇼핑가를 따라 걷고 있다.",
+                    D: "배송 트럭이 진입로에서 가구를 내리고 있다."
+                },
+                answer: "A",
+                explanation: "연립·단독주택들이 이어진 거리 앞쪽 잔디와 보도 가장자리에 승용차와 SUV들이 주차되어 있으므로 (A)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Cars are parked in front of houses along a street.",
+                        ko: "차들이 거리를 따라 주택들 앞에 주차되어 있다. (정답 문장)"
+                    },
+                    {
+                        en: "Two-story houses with pitched roofs line the road.",
+                        ko: "경사진 지붕의 2층 주택들이 도로를 따라 늘어서 있다."
+                    },
+                    {
+                        en: "Young trees stand along the edge of the lawn in front of the homes.",
+                        ko: "주택 앞 잔디밭 가장자리를 따라 어린 나무들이 서 있다."
+                    }
+                ]
+            },
+            {
+                id: 17,
+                image: "toeic_p1_images/outdoors_17.png",
+                choices: {
+                    A: "A mechanic is inspecting an engine on an open runway.",
+                    B: "Luggage carts are being loaded into a cargo hold.",
+                    C: "Passengers are climbing stairs to board an airplane.",
+                    D: "Pilots are walking across a terminal concourse."
+                },
+                choicesKo: {
+                    A: "정비사가 활주로에서 엔진을 점검하고 있다.",
+                    B: "수하물 카트들이 화물칸에 실리고 있다.",
+                    C: "승객들이 비행기에 탑승하기 위해 계단을 오르고 있다.",
+                    D: "조종사들이 터미널 연결 통로를 가로질러 걷고 있다."
+                },
+                answer: "C",
+                explanation: "주기장에 서 있는 항공기 출입문으로 이어진 이동식 탑승 계단을 승객들이 올라가고 있으므로 (C)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Passengers are climbing stairs to board an airplane.",
+                        ko: "승객들이 비행기에 탑승하기 위해 계단을 오르고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A boarding staircase is positioned beside a parked aircraft.",
+                        ko: "탑승 계단이 주기된 항공기 옆에 놓여 있다."
+                    },
+                    {
+                        en: "Travelers with backpacks are waiting near the base of the stairs.",
+                        ko: "배낭을 멘 여행객들이 계단 아래쪽 근처에서 기다리고 있다."
+                    }
+                ]
+            },
+            {
+                id: 18,
+                image: "toeic_p1_images/outdoors_18.jpg",
+                choices: {
+                    A: "Swimmers are racing across a wide river.",
+                    B: "Small boats are moored near a dock on a lake.",
+                    C: "A worker is repairing a wooden bridge over a stream.",
+                    D: "Cars are parked along a mountain highway."
+                },
+                choicesKo: {
+                    A: "수영하는 사람들이 넓은 강을 가로질러 경주하고 있다.",
+                    B: "작은 보트들이 호수 위 선착장 근처에 매어져 있다.",
+                    C: "작업자가 개울 위 나무다리를 수리하고 있다.",
+                    D: "차들이 산악 고속도로를 따라 주차되어 있다."
+                },
+                answer: "B",
+                explanation: "산과 숲으로 둘러싸인 호수의 부교(선착장) 옆에 작은 보트들이 정박해 있으므로 (B)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "Small boats are moored near a dock on a lake.",
+                        ko: "작은 보트들이 호수 위 선착장 근처에 매어져 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A floating dock extends into the lake water.",
+                        ko: "부교가 호수 물속으로 뻗어 나와 있다."
+                    },
+                    {
+                        en: "Forested hills and mountains surround the lake.",
+                        ko: "숲이 우거진 언덕과 산들이 호수를 둘러싸고 있다."
+                    }
+                ]
+            },
+            {
+                id: 19,
+                image: "toeic_p1_images/outdoors_19.png",
+                choices: {
+                    A: "A jogger is stretching beside a fountain in a plaza.",
+                    B: "Streetlamps are being installed along a sidewalk.",
+                    C: "A vendor is pushing a food cart through a crowd.",
+                    D: "People are walking along a paved path in a park."
+                },
+                choicesKo: {
+                    A: "조깅하는 사람이 광장 분수 옆에서 스트레칭하고 있다.",
+                    B: "보도를 따라 가로등이 설치되고 있다.",
+                    C: "상인이 인파 속으로 음식 카트를 밀고 가고 있다.",
+                    D: "사람들이 공원의 포장된 길을 따라 걷고 있다."
+                },
+                answer: "D",
+                explanation: "나무와 가로등이 있는 공원의 포장된 산책로를 따라 사람들이 걷고 있고 한 여성이 유모차를 밀고 있으므로 (D)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "People are walking along a paved path in a park.",
+                        ko: "사람들이 공원의 포장된 길을 따라 걷고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A woman is pushing a stroller along a park walkway.",
+                        ko: "한 여성이 공원 산책로를 따라 유모차를 밀고 있다."
+                    },
+                    {
+                        en: "Tall trees and a black lamppost line the path.",
+                        ko: "키 큰 나무들과 검은색 가로등이 길을 따라 늘어서 있다."
+                    }
+                ]
+            },
+            {
+                id: 20,
+                image: "toeic_p1_images/outdoors_20.jpg",
+                choices: {
+                    A: "A person is paddling a kayak on the water.",
+                    B: "Rowers are competing in a race along a shoreline.",
+                    C: "A fisherman is casting a line from a rocky bank.",
+                    D: "Boats are anchored side by side near a sandy beach."
+                },
+                choicesKo: {
+                    A: "한 사람이 물 위에서 카약을 저으며 노를 젓고 있다.",
+                    B: "조정 선수들이 해안선을 따라 경주하고 있다.",
+                    C: "낚시꾼이 바위 둔덕에서 낚싯줄을 던지고 있다.",
+                    D: "모래사장 근처에 보트들이 나란히 닻을 내리고 떠 있다."
+                },
+                answer: "A",
+                explanation: "물결이 이는 수면 위에서 방수 재킷과 장갑을 착용한 사람이 카약에 앉아 양날 노(paddle)를 잡고 물 위에 떠 있으므로 (A)가 정답입니다.",
+                possibleAnswers: [
+                    {
+                        en: "A person is paddling a kayak on the water.",
+                        ko: "한 사람이 물 위에서 카약을 저으며 노를 젓고 있다. (정답 문장)"
+                    },
+                    {
+                        en: "A kayaker holds a double-bladed paddle over rippling water.",
+                        ko: "카약 타는 사람이 잔물결이 이는 물 위에서 양날 노를 잡고 있다."
+                    },
+                    {
+                        en: "A light-blue kayak floats on dark, rippled water.",
+                        ko: "연한 파란색 카약 한 척이 잔물결 이는 어두운 물 위에 떠 있다."
+                    }
+                ]
+            }
+        ];
+
+        let currentIndex = 0;
+        let attempts = 0;
+        let isSolvedOrEnded = false;
+        let isTextVisible = false;
+        let isPlayingSequence = false;
+        let audioToken = 0;
+        let voicePool = [];
+
+        const FALLBACK_VOICES = [
+            { lang: "en-US", pitch: 1.14, rate: 0.96, voice: null },
+            { lang: "en-US", pitch: 0.85, rate: 0.97, voice: null },
+            { lang: "en-GB", pitch: 1.10, rate: 0.95, voice: null },
+            { lang: "en-GB", pitch: 0.86, rate: 0.95, voice: null }
+        ];
+
+        function applyOrientationClass(imgEl) {
+            const wrapper = document.getElementById("photo-wrapper");
+            if (!imgEl || !wrapper) return;
+            const isPortrait = imgEl.naturalHeight > imgEl.naturalWidth;
+            wrapper.classList.toggle("is-portrait", isPortrait);
+            wrapper.classList.toggle("is-landscape", !isPortrait);
+        }
+
+        function buildVoicePool() {
+            if (!("speechSynthesis" in window)) {
+                voicePool = FALLBACK_VOICES;
+                return;
+            }
+            const allVoices = window.speechSynthesis.getVoices() || [];
+            const enVoices = allVoices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("en"));
+            const usVoices = enVoices.filter((v) => v.lang.toLowerCase().includes("us"));
+            const gbVoices = enVoices.filter((v) => v.lang.toLowerCase().includes("gb") || v.lang.toLowerCase().includes("uk"));
+
+            const usF = usVoices[0] || enVoices[0] || null;
+            const usM = usVoices[1] || usVoices[0] || enVoices[1] || usF;
+            const gbF = gbVoices[0] || usF;
+            const gbM = gbVoices[1] || gbVoices[0] || usM;
+
+            voicePool = [
+                { lang: usF ? usF.lang : "en-US", pitch: 1.15, rate: 0.96, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.84, rate: 0.97, voice: usM },
+                { lang: gbF ? gbF.lang : "en-GB", pitch: 1.12, rate: 0.95, voice: gbF },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.08, rate: 0.95, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.90, rate: 0.96, voice: usM },
+                { lang: gbM ? gbM.lang : "en-GB", pitch: 0.85, rate: 0.95, voice: gbM },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.18, rate: 0.97, voice: usF },
+                { lang: usM ? usM.lang : "en-US", pitch: 0.82, rate: 0.95, voice: usM },
+                { lang: usF ? usF.lang : "en-US", pitch: 1.10, rate: 0.96, voice: usF },
+                { lang: gbF ? gbF.lang : "en-GB", pitch: 1.06, rate: 0.95, voice: gbF }
+            ];
+        }
+
+        function getVoiceForIndex(idx) {
+            return voicePool[idx % voicePool.length] || FALLBACK_VOICES[0];
+        }
+
+        function stopAudio() {
+            audioToken++;
+            isPlayingSequence = false;
+            const playBtn = document.getElementById("play-question-btn");
+            playBtn.classList.remove("playing");
+            playBtn.textContent = "▶ 문제 재생";
+            if ("speechSynthesis" in window) {
+                window.speechSynthesis.cancel();
+            }
+        }
+
+        function speakText(text, profile) {
+            return new Promise((resolve) => {
+                if (!("speechSynthesis" in window)) {
+                    resolve();
+                    return;
+                }
+                const utter = new SpeechSynthesisUtterance(text);
+                utter.lang = profile.lang || "en-US";
+                utter.pitch = profile.pitch || 1.0;
+                utter.rate = profile.rate || 0.96;
+                if (profile.voice) {
+                    utter.voice = profile.voice;
+                }
+                utter.onend = () => resolve();
+                utter.onerror = () => resolve();
+                window.speechSynthesis.speak(utter);
+            });
+        }
+
+        function sleep(ms) {
+            return new Promise((resolve) => setTimeout(resolve, ms));
+        }
+
+        async function speakChoice(letter, sentence, token) {
+            const voice = getVoiceForIndex(currentIndex + letter.charCodeAt(0));
+            await speakText(`(${letter})`, voice);
+            if (token !== undefined && token !== audioToken) return;
+            await sleep(320);
+            if (token !== undefined && token !== audioToken) return;
+            await speakText(sentence, voice);
+        }
+
+        async function playAllChoices() {
+            if (isPlayingSequence) {
+                stopAudio();
+                return;
+            }
+            stopAudio();
+            isPlayingSequence = true;
+            const myToken = audioToken;
+            const playBtn = document.getElementById("play-question-btn");
+            playBtn.classList.add("playing");
+            playBtn.textContent = "■ 재생 중지";
+
+            const q = PART1_QUESTIONS[currentIndex];
+            const letters = ["A", "B", "C", "D"];
+
+            for (let i = 0; i < letters.length; i++) {
+                if (myToken !== audioToken) return;
+                const l = letters[i];
+                await speakChoice(l, q.choices[l], myToken);
+                if (myToken !== audioToken) return;
+                if (i < letters.length - 1) {
+                    await sleep(450);
+                }
+            }
+
+            if (myToken === audioToken) {
+                isPlayingSequence = false;
+                playBtn.classList.remove("playing");
+                playBtn.textContent = "▶ 문제 재생";
+            }
+        }
+
+        function applyChoiceVisibility() {
+            document.querySelectorAll(".choice-sentence").forEach((el) => {
+                if (isTextVisible) {
+                    el.classList.remove("blurred-text");
+                    el.classList.add("revealed-text");
+                } else {
+                    el.classList.remove("revealed-text");
+                    el.classList.add("blurred-text");
+                }
+            });
+        }
+
+        function showExplanationPanel(q, headlineText, isCorrectBox) {
+            const feedbackBox = document.getElementById("feedback-box");
+            const headlineEl = document.getElementById("feedback-headline");
+            const detailEl = document.getElementById("explanation-detail");
+            const possibleWrap = document.getElementById("possible-trigger-wrap");
+
+            feedbackBox.className = `feedback-box show ${isCorrectBox ? "correct" : "wrong"}`;
+            headlineEl.textContent = headlineText;
+            detailEl.innerHTML = `
+                <p><strong>정답:</strong> (${q.answer}) ${q.choices[q.answer]} — ${q.choicesKo[q.answer]}</p>
+                <p><strong>해설:</strong> ${q.explanation}</p>
+            `;
+            possibleWrap.classList.add("show");
+        }
+
+        function renderPossibleAnswers(q) {
+            const panel = document.getElementById("photo-extra-panel");
+            const list = document.getElementById("extra-sentence-list");
+            list.innerHTML = "";
+
+            q.possibleAnswers.forEach((item, idx) => {
+                const row = document.createElement("div");
+                row.className = "extra-sentence-row";
+
+                const spkBtn = document.createElement("button");
+                spkBtn.type = "button";
+                spkBtn.className = "speaker-btn";
+                spkBtn.textContent = "🔊";
+                spkBtn.title = `가능한 묘사 ${idx + 1} 듣기`;
+                spkBtn.addEventListener("click", async () => {
+                    stopAudio();
+                    await speakText(item.en, getVoiceForIndex(idx + 2));
+                });
+
+                const textWrap = document.createElement("div");
+                textWrap.innerHTML = `
+                    <span class="extra-sentence-text">${item.en}</span>
+                    <span class="extra-sentence-sub">${item.ko}</span>
+                `;
+
+                row.appendChild(spkBtn);
+                row.appendChild(textWrap);
+                list.appendChild(row);
+            });
+
+            panel.classList.add("show");
+            panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        function handleChoiceSelect(letter, btnEl) {
+            if (isPlayingSequence) {
+                stopAudio();
+            }
+            if (isSolvedOrEnded) return;
+
+            const q = PART1_QUESTIONS[currentIndex];
+            attempts += 1;
+            document.getElementById("status-note").textContent = `시도 횟수: ${attempts} / 2`;
+
+            const feedbackBox = document.getElementById("feedback-box");
+            const headlineEl = document.getElementById("feedback-headline");
+            const detailEl = document.getElementById("explanation-detail");
+
+            if (letter === q.answer) {
+                isSolvedOrEnded = true;
+                isTextVisible = true;
+                applyChoiceVisibility();
+                btnEl.classList.remove("wrong");
+                btnEl.classList.add("correct");
+                showExplanationPanel(q, "짝짝짝짝~ 정답입니다~!", true);
+            } else {
+                btnEl.classList.add("wrong");
+                if (attempts >= 2) {
+                    isSolvedOrEnded = true;
+                    isTextVisible = true;
+                    applyChoiceVisibility();
+
+                    const correctBtn = document.querySelector(`.choice-btn[data-letter="${q.answer}"]`);
+                    if (correctBtn) {
+                        correctBtn.classList.add("correct");
+                    }
+                    showExplanationPanel(q, "Oops! 2차 시도까지 오답입니다. 정답과 해설을 확인하세요.", false);
+                } else {
+                    feedbackBox.className = "feedback-box show wrong";
+                    headlineEl.textContent = "Oops! 다시 도전하세요~";
+                    detailEl.innerHTML = "<p>사진 속 실외 공간과 사물·사람들의 상황을 다시 확인해 보세요. (1회 추가 기회)</p>";
+                }
+            }
+        }
+
+        function renderQuestion() {
+            stopAudio();
+            const q = PART1_QUESTIONS[currentIndex];
+            attempts = 0;
+            isSolvedOrEnded = false;
+            isTextVisible = false;
+
+            document.getElementById("progress-text").textContent = `문제 ${currentIndex + 1} / ${PART1_QUESTIONS.length}`;
+            document.getElementById("status-note").textContent = "시도 횟수: 0 / 2";
+
+            const photoEl = document.getElementById("question-photo");
+            photoEl.onload = () => applyOrientationClass(photoEl);
+            photoEl.src = q.image;
+            photoEl.alt = `실외 사진 문제 ${currentIndex + 1}`;
+            if (photoEl.complete && photoEl.naturalWidth > 0) {
+                applyOrientationClass(photoEl);
+            }
+
+            document.getElementById("photo-extra-panel").className = "photo-extra-panel";
+            document.getElementById("extra-sentence-list").innerHTML = "";
+            document.getElementById("feedback-box").className = "feedback-box";
+            document.getElementById("possible-trigger-wrap").className = "possible-trigger-wrap";
+
+            const choicesList = document.getElementById("choices-list");
+            choicesList.innerHTML = "";
+
+            ["A", "B", "C", "D"].forEach((letter) => {
+                const row = document.createElement("div");
+                row.className = "choice-row";
+
+                const spkBtn = document.createElement("button");
+                spkBtn.type = "button";
+                spkBtn.className = "speaker-btn";
+                spkBtn.textContent = "🔊";
+                spkBtn.title = `보기 (${letter}) 듣기`;
+                spkBtn.addEventListener("click", async (e) => {
+                    e.stopPropagation();
+                    stopAudio();
+                    await speakChoice(letter, q.choices[letter]);
+                });
+
+                const choiceBtn = document.createElement("button");
+                choiceBtn.type = "button";
+                choiceBtn.className = "choice-btn";
+                choiceBtn.dataset.letter = letter;
+                choiceBtn.innerHTML = `
+                    <span>(${letter})</span>
+                    <span class="choice-sentence blurred-text">${q.choices[letter]}</span>
+                `;
+                choiceBtn.addEventListener("click", () => handleChoiceSelect(letter, choiceBtn));
+
+                row.appendChild(spkBtn);
+                row.appendChild(choiceBtn);
+                choicesList.appendChild(row);
+            });
+        }
+
+        document.getElementById("play-question-btn").addEventListener("click", playAllChoices);
+
+        document.getElementById("toggle-visibility-btn").addEventListener("click", () => {
+            isTextVisible = !isTextVisible;
+            applyChoiceVisibility();
+        });
+
+        document.getElementById("possible-answers-btn").addEventListener("click", () => {
+            renderPossibleAnswers(PART1_QUESTIONS[currentIndex]);
+        });
+
+        document.getElementById("next-btn").addEventListener("click", () => {
+            if (currentIndex < PART1_QUESTIONS.length - 1) {
+                currentIndex += 1;
+                renderQuestion();
+            } else {
+                alert("실외 사진 20문항을 모두 풀었습니다! 첫 문제부터 다시 연습합니다.");
+                currentIndex = 0;
+                renderQuestion();
+            }
+        });
+
+        buildVoicePool();
+        if ("speechSynthesis" in window && typeof window.speechSynthesis.addEventListener === "function") {
+            window.speechSynthesis.addEventListener("voiceschanged", buildVoicePool);
+        }
+
+        renderQuestion();
+    </script>
+</body>
+</html>
